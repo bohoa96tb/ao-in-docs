@@ -1,0 +1,93 @@
+# DESIGN-LOG — Nhật ký mẫu đã làm (chống trùng lặp)
+
+Nguồn sự thật chống trùng của dự án `ao-in-system`. Agent mới đọc file này trước khi chọn ý tưởng; làm mẫu mới xong cập nhật thêm một dòng vào đúng mục, kèm nhóm, từ triện và format video. Đối chiếu thêm `GET https://aoin.hsk30.xyz/api/catalog` và `used_ideas.md` cạnh file này (nhật ký ý tưởng săn mẫu từ ốp điện thoại Trung Quốc theo chu kỳ 7 chủ đề, mục 2A của SKILL.md — bắt buộc đọc trước khi lên ý tưởng, ghi bổ sung sau mỗi ngày 2 mẫu).
+
+Cập nhật lần cuối: 25/12/2026 (2 mẫu Thứ 6 `doc-tiep-di`/`next-panel-please` đã lên live; catalog live 22 mẫu / 10 nhóm).
+
+## Trạng thái catalog/website (kiểm 25/12/2026)
+
+- Repo `master`: **22 mẫu**, 10 nhóm (gồm 2 mẫu Thứ 6 `doc-tiep-di`, `next-panel-please`).
+- Live `https://aoin.hsk30.xyz/api/catalog` kiểm 25/12/2026: **count 22**, đủ 10 nhóm, cả 22 mẫu `available: true`, giá áo 169.000đ.
+- Frontend lấy chip nhóm động từ mẫu đang bán trong `/api/catalog` (không hardcode nhóm), nên sau deploy nhóm mới tự hiện và lọc được.
+- Nhóm chuẩn chưa có mẫu: **Dark Aesthetic / Tối giản Á Đông**. Nhóm vừa dùng Ngày 12–13 (Ẩm thực, Cyber, Giấc Mơ, 3D Pop) tránh lặp ngay đợt kế tiếp nếu còn lựa chọn.
+- Format video gallery đã dùng (không dùng lại): outfit-change hard-cut, Underground Garage Hip-Hop Dance (Ngày 12); Christmas Car Toe-Tap Fashion, Cafe Selfie with Iced Latte (Ngày 13). Video người thật ~12 giây 720×1280–1080×1920 là mặc định; bản tạm mockup chỉ là dự phòng.
+
+## Ngày 1–6 (12–17/12/2026) — trước catalog
+
+| Ngày | Mẫu thư pháp | Mẫu minh họa/ẩm thực |
+|---|---|---|
+| Ngày 1 (12/12) | Tạm ổn (chưa ổn lắm) | — |
+| Ngày 2 (13/12) | Bình tĩnh sống (đừng đụng deadline) | Mèo Nón Lá — Cà Phê Sáng |
+| Ngày 3 (14/12) | Hướng nội (part-time) | Phở Sáng |
+| Ngày 4 (15/12) | Chờ lương (giữa tháng rồi đó) | Bánh Mì |
+| Ngày 5 (16/12) | Chữa lành (bằng trà sữa) | Trà Đá vỉa hè |
+| Ngày 6 (17/12) | Hết pin (cần sạc bằng tiền) | Bún Đậu |
+
+- Series ẩm thực đã có 5 món trước catalog: Cà Phê — Phở — Bánh Mì — Trà Đá — Bún Đậu; Cơm Tấm đã làm Ngày 12 (24/12). Xôi Xéo chưa làm.
+- Câu tránh trùng bổ sung: "Làm vì đam mê (đam mê tiền)".
+
+## Ngày 7–13 (19–25/12/2026) — 2 mẫu/ngày + catalog
+
+| Ngày | Video 1 | Video 2 |
+|---|---|---|
+| 19/12 (Ngày 7) | Ủ tê rồi (deadline dí quá), triện KPI — format outfit-change hard-cut | Mèo samurai "ĐI LÀM NHƯ ĐI CHIẾN", triện MEO — whip-pan |
+| 20/12 (Ngày 8) | Cổ điển, tôn trọng (không chạy theo trend), triện VN — drum-beat dance | Mèo phi công "BAY QUA DEADLINE" qua vịnh Hạ Long — hair-flip outfit change |
+| 21/12 (Ngày 9) | Bá khí (đi làm thôi), triện HAI — red-lit transition | Tuần lộc "CHẠY KỊP NOEL", triện NOEL — K-pop dance |
+| 22/12 (Ngày 10) | Nhiệm vụ hệ thống (đã nhận nhiệm vụ), triện NV — night sidewalk hand gesture | Mèo đầu bếp "ĐÔNG CHÍ ẤM NO", triện CHÈ — hand dance |
+| 23/12 (Ngày 11, làm trước tối 22/12) | Đếm ngược (tới Tết rồi), triện TẾT | Mèo ông già Noel "PHÁT QUÀ ĐÂY", triện QUÀ |
+| 24/12 (Ngày 12, làm tối 22/12) | CƠM TẤM (sườn bì chả), triện NGON — Ẩm thực & Văn hóa Việt, video người thật format Pajamas-to-Black-Dress hard-cut outfit-change (museaigen gallery), trắng → đen; bản tạm mockup ga giường kem/gạt chéo | CHỐT ĐƠN (trước khi hết size), triện ĐƠN — Cyber / 3D Chrome, video người thật format Underground Garage Hip-Hop Dance (museaigen gallery); bản tạm mockup sàn bê tông/Color-Pop |
+| 25/12 (Ngày 13, làm tối 22/12) | TỰ DO TÀI CHÍNH (đang nạp…), triện MƠ — Giấc Mơ & Tự Do, video người thật format Christmas Car Toe-Tap Fashion (museaigen gallery) | BÉ NGOAN (ngoan xinh yêu), triện NGOAN — 3D Pop / Vinyl Art Toy, video người thật format Cafe Selfie with Iced Latte (museaigen gallery) |
+
+- Câu "Tua về Chủ nhật" đã thử 2 bản đều sai dấu, đã bỏ — không dùng lại trừ khi kiểm dấu đạt.
+
+## Mẫu bổ sung theo prompt của chủ shop (22/12/2026)
+
+- **CẦM TIỀN (nhiệm vụ 1)**, triện NO.1 — nhân vật đeo kính râm ôm cọc tiền; nhóm live: Minh họa Gen Z. Bản cặp NO.2 mới là đề xuất, chưa làm.
+- **Mèo thần tài — LÌ XÌ ĐI**, triện TẾT — mèo thần tài khăn đỏ ôm bao lì xì, hoa đào; nhóm live: Tết 2027.
+- Áo mèo tàu điện (video nhân vật, in trước + in lưng, giao 19/12) — chủ đề mèo đi tàu đã dùng.
+
+## Catalog (22 mẫu repo/live sau đợt 25/12 Thứ 6)
+
+| Slug | Tiêu đề | Nhóm | Ngày |
+|---|---|---|---|
+| u-te-roi | Ủ tê rồi (deadline dí quá) | Thư pháp Gen Z | 2026-12-19 |
+| meo-samurai-di-lam-nhu-di-chien | Mèo samurai — ĐI LÀM NHƯ ĐI CHIẾN | Mèo & minh họa | 2026-12-19 |
+| co-dien-ton-trong | Cổ điển, tôn trọng (không chạy theo trend) | Thư pháp Gen Z | 2026-12-20 |
+| meo-phi-cong-bay-qua-deadline | Mèo phi công — BAY QUA DEADLINE | Mèo & minh họa | 2026-12-20 |
+| ba-khi | Bá khí (đi làm thôi) | Thư pháp Gen Z | 2026-12-21 |
+| tuan-loc-chay-kip-noel | Tuần lộc — CHẠY KỊP NOEL | Noel – Đông chí | 2026-12-21 |
+| nhiem-vu-he-thong | Nhiệm vụ hệ thống (đã nhận nhiệm vụ) | Thư pháp Gen Z | 2026-12-22 |
+| meo-dau-bep-dong-chi-am-no | Mèo đầu bếp — ĐÔNG CHÍ ẤM NO | Noel – Đông chí | 2026-12-22 |
+| cam-tien-nhiem-vu-1 | CẦM TIỀN (nhiệm vụ 1) | Minh họa Gen Z | 2026-12-22 |
+| meo-than-tai-li-xi-di | Mèo thần tài — LÌ XÌ ĐI | Tết 2027 | 2026-12-22 |
+| dem-nguoc-toi-tet-roi | Đếm ngược (tới Tết rồi) | Thư pháp Gen Z | 2026-12-23 |
+| meo-ong-gia-noel-phat-qua-day | Mèo ông già Noel — PHÁT QUÀ ĐÂY | Noel – Đông chí | 2026-12-23 |
+| com-tam-suon-bi-cha | CƠM TẤM (sườn bì chả) | Ẩm thực & Văn hóa Việt | 2026-12-24 |
+| chot-don-chrome | CHỐT ĐƠN (trước khi hết size) | Cyber / 3D Chrome | 2026-12-24 |
+| tu-do-tai-chinh | TỰ DO TÀI CHÍNH (đang nạp…) | Giấc Mơ & Tự Do | 2026-12-25 |
+| be-ngoan-vinyl | BÉ NGOAN (ngoan xinh yêu) | 3D Pop / Vinyl Art Toy | 2026-12-25 |
+| hom-nay-cham-mot-chut | HÔM NAY CHẬM MỘT CHÚT (cũng không sao) | Chữa lành pastel | 2026-12-26 |
+| hotto-hitoiki | ほっと一息 — Cừu ngủ trên trăng | Chữa lành pastel | 2026-12-26 |
+| ngot-ma-ngau | NGỌT MÀ NGẦU (đừng chọc) | Mèo & minh họa | 2026-12-24 |
+| sweet-but-savage | SWEET BUT SAVAGE (handle with care) | Mèo & minh họa | 2026-12-24 |
+| doc-tiep-di | ĐỌC TIẾP ĐI (chương sau hay hơn) | Minh họa Gen Z | 2026-12-25 |
+| next-panel-please | NEXT PANEL, PLEASE / つづく | Minh họa Gen Z | 2026-12-25 |
+
+## Cách cập nhật log
+
+Mỗi đợt mẫu mới thêm: ngày, tiêu đề nguyên văn kèm dấu, nhóm (theo 8 nhóm chuẩn trong SKILL.md), từ triện, format video gallery (hoặc bối cảnh + hiệu ứng nếu bản tạm mockup), slug catalog, trạng thái repo/live (push commit nào, đã deploy/kiểm live chưa). Không xóa dòng cũ; mẫu bị loại ghi rõ "đã bỏ" kèm lý do.
+
+## Ngày 14 — 26/12/2026 (làm 23/12, quy trình săn ốp Thứ 4 韩系治愈手机壳)
+- HÔM NAY CHẬM MỘT CHÚT (cũng không sao) — thỏ tai cụp ôm trà sữa trên mây hồng, nhóm Chữa lành pastel, slug `hom-nay-cham-mot-chut`, áo trắng/kem đẹp nhất. Video format: Window Phone Selfie One-Take (museaigen gallery, thích ứng sáng cửa sổ + nhấp trà sữa).
+- ほっと一息 — cừu kem ngủ trên trăng khuyết, nhóm Chữa lành pastel, slug `hotto-hitoiki`, áo trắng/kem đẹp nhất. Video format: Seoul First Snow Night Selfie Vlog (museaigen gallery, thích ứng phố đêm tuyết nhẹ, áo đen).
+- Nguồn DNA: Xiaohongshu 韩系治愈手机壳 + ZCOOL Daily Life 奶油黄; chi tiết chống trùng ở `used_ideas.md`.
+
+## Thứ 5 — 24/12/2026 (quy trình săn ốp 甜酷风手机壳)
+- NGỌT MÀ NGẦU (đừng chọc) — mèo đen kính hồng ôm dâu tây, vệt ngựa vằn hồng-đen, nhóm Mèo & minh họa, triện NGẦU, slug `ngot-ma-ngau`, áo trắng đẹp nhất / áo đen chữ kem. Video format gallery: Luxury Dressing Room Mirror Selfie (museaigen, tạo lại 24/12 khoe combo áo + ốp dẻo trong cùng mẫu, cận cảnh cuối tay cầm ốp; bản Neon Street trước đó đã thay).
+- SWEET BUT SAVAGE (handle with care) — thỏ trắng nơ đen ôm cherry, tim hồng sao đen, nhóm Mèo & minh họa, triện NGỌT, slug `sweet-but-savage`, áo trắng đẹp nhất / áo đen chữ kem. Video format gallery: Seoul Restaurant Candlelight Selfie Vlog (museaigen, tạo lại 24/12 cafe ánh nến, iPhone úp mặt lưng ốp dẻo trong trên bàn + cận cảnh cuối combo; bản Convenience Store trước đó đã thay).
+- Nguồn DNA: 1688/Taobao + Xiaohongshu 甜酷风手机壳; chi tiết chống trùng ở `used_ideas.md`. Catalog live sau đợt: 20 mẫu / 10 nhóm.
+
+## Thứ 6 — 25/12/2026 (quy trình săn ốp 复古漫画手机壳, làm trước 24/12)
+- ĐỌC TIẾP ĐI (chương sau hay hơn) — nhân vật kính tròn đọc truyện 3 ô giấy kem/đỏ gạch/xanh mực, nhóm Minh họa Gen Z, slug `doc-tiep-di`, áo trắng đẹp nhất / áo đen đọc rõ. Video Phim ngắn AI 3 cảnh Script-First: văn phòng chiều Thứ 6 gập laptop deadline → cafe lộ áo + ốp truyện tranh.
+- NEXT PANEL, PLEASE / つづく — robot thiếc retro cầm máy ảnh phim bấm nút chuyển cảnh, vàng mù tạt/xanh rêu, nhóm Minh họa Gen Z, slug `next-panel-please`, áo trắng đẹp nhất / áo đen đọc rõ. Video Phim ngắn AI 3 cảnh Script-First: hết pin xã hội bật chế độ máy bay → phố chiều lộ áo + ốp robot.
+- Catalog sau đợt: 22 mẫu / 10 nhóm; đã deploy + kiểm live 25/12/2026, cả 2 mẫu `available: true`, mockup phôi áo chụp thật 500px/y=715.
