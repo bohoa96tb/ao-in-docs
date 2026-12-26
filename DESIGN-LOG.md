@@ -1,14 +1,14 @@
 # DESIGN-LOG — Nhật ký mẫu đã làm (chống trùng lặp)
 
-Nguồn sự thật chống trùng của dự án `ao-in-system`. Agent mới đọc file này trước khi chọn ý tưởng; làm mẫu mới xong cập nhật thêm một dòng vào đúng mục, kèm nhóm, từ triện và format video. Đối chiếu thêm `GET https://aoin.hsk30.xyz/api/catalog` và `used_ideas.md` cạnh file này (nhật ký ý tưởng săn mẫu từ ốp điện thoại Trung Quốc theo chu kỳ 7 chủ đề, mục 2A của SKILL.md — bắt buộc đọc trước khi lên ý tưởng, ghi bổ sung sau mỗi ngày 2 mẫu).
+Nguồn sự thật chống trùng của dự án `ao-in-system`. Agent mới đọc file này trước khi chọn ý tưởng; làm mẫu mới xong cập nhật thêm một dòng vào đúng mục, kèm nhóm, từ triện và format video. Đối chiếu thêm metadata catalog trong kho private, `GET https://aoin.hsk30.xyz/api/catalog` và `used_ideas.md` cạnh skill (nhật ký ý tưởng săn mẫu từ ốp điện thoại Trung Quốc theo chu kỳ 7 chủ đề, mục 2A của SKILL.md — bắt buộc đọc trước khi lên ý tưởng, ghi bổ sung sau mỗi ngày 2 mẫu).
 
-Cập nhật lần cuối: 25/12/2026 (thêm 2 mẫu Thứ 6 `tu-tu-thoi`/`press-start-no-work` từ Gemini; catalog 24 mẫu / 10 nhóm).
+Cập nhật lần cuối: 26/12/2026 (thêm 2 mẫu Thứ 7 Dark Samurai `bushido-crimson-blade`/`samurai-soul-sumie` từ Gemini; catalog 26 mẫu / 10 nhóm).
 
-## Trạng thái catalog/website (kiểm 25/12/2026)
+## Trạng thái catalog/website (kiểm 26/12/2026)
 
-- Repo `master`: **24 mẫu**, 10 nhóm (gồm 4 mẫu Thứ 6 `doc-tiep-di`, `next-panel-please`, `tu-tu-thoi`, `press-start-no-work`).
-- Live `https://aoin.hsk30.xyz/api/catalog` kiểm 25/12/2026 sau đợt này: **count 24**, đủ 10 nhóm, cả 24 mẫu `available: true`, giá áo 169.000đ.
-- Frontend lấy chip nhóm động từ mẫu đang bán trong `/api/catalog` (không hardcode nhóm), nên sau deploy nhóm mới tự hiện và lọc được.
+- Repo `master`: **26 mẫu**, 10 nhóm (mới nhất: `#25 bushido-crimson-blade`, `#26 samurai-soul-sumie`).
+- Live `https://aoin.hsk30.xyz/api/catalog` kiểm 26/12/2026 sau đợt này: **count 26**, đủ 10 nhóm, cả 26 mẫu `available: true`, giá áo 169.000đ.
+- Frontend frontend trang shop lấy chip nhóm động từ mẫu `available` trong `/api/catalog` (không hardcode nhóm), nên sau deploy 4 nhóm mới tự hiện và lọc được; test catalog có assert lọc đúng 1 mẫu cho từng nhóm mới.
 - Nhóm chuẩn chưa có mẫu: **Dark Aesthetic / Tối giản Á Đông**. Nhóm vừa dùng Ngày 12–13 (Ẩm thực, Cyber, Giấc Mơ, 3D Pop) tránh lặp ngay đợt kế tiếp nếu còn lựa chọn.
 - Format video gallery đã dùng (không dùng lại): outfit-change hard-cut, Underground Garage Hip-Hop Dance (Ngày 12); Christmas Car Toe-Tap Fashion, Cafe Selfie with Iced Latte (Ngày 13). Video người thật ~12 giây 720×1280–1080×1920 là mặc định; bản tạm mockup chỉ là dự phòng.
 
@@ -46,7 +46,7 @@ Cập nhật lần cuối: 25/12/2026 (thêm 2 mẫu Thứ 6 `tu-tu-thoi`/`press
 - **Mèo thần tài — LÌ XÌ ĐI**, triện TẾT — mèo thần tài khăn đỏ ôm bao lì xì, hoa đào; nhóm live: Tết 2027.
 - Áo mèo tàu điện (video nhân vật, in trước + in lưng, giao 19/12) — chủ đề mèo đi tàu đã dùng.
 
-## Catalog (24 mẫu repo/live sau đợt 25/12 Thứ 6)
+## Catalog (26 mẫu repo/live sau đợt 26/12 Thứ 7)
 
 | Slug | Tiêu đề | Nhóm | Ngày |
 |---|---|---|---|
@@ -74,10 +74,12 @@ Cập nhật lần cuối: 25/12/2026 (thêm 2 mẫu Thứ 6 `tu-tu-thoi`/`press
 | next-panel-please | NEXT PANEL, PLEASE / つづく | Minh họa Gen Z | 2026-12-25 |
 | tu-tu-thoi | TỪ TỪ THÔI (GẤP LÀM GÌ) | Minh họa Gen Z | 2026-12-25 |
 | press-start-no-work | PRESS START (NO WORK TODAY) | Minh họa Gen Z | 2026-12-25 |
+| bushido-crimson-blade | BUSHIDO SPIRIT (サムライ · TOKYO) | Minh họa Gen Z | 2026-12-26 |
+| samurai-soul-sumie | SAMURAI SOUL (侍の魂) | Minh họa Gen Z | 2026-12-26 |
 
 ## Cách cập nhật log
 
-Mỗi đợt mẫu mới thêm: ngày, tiêu đề nguyên văn kèm dấu, nhóm (theo 8 nhóm chuẩn trong SKILL.md), từ triện, format video gallery (hoặc bối cảnh + hiệu ứng nếu bản tạm mockup), slug catalog, trạng thái repo/live (push commit nào, đã deploy/kiểm live chưa). Không xóa dòng cũ; mẫu bị loại ghi rõ "đã bỏ" kèm lý do.
+Mỗi đợt mẫu mới thêm: ngày, tiêu đề nguyên văn kèm dấu, nhóm (theo 8 nhóm chuẩn trong SKILL.md), từ triện, format video gallery (hoặc bối cảnh + hiệu ứng nếu bản tạm mockup), slug catalog, trạng thái repo/live (push commit nào, đã deploy máy chủ/kiểm live chưa). Không xóa dòng cũ; mẫu bị loại ghi rõ "đã bỏ" kèm lý do.
 
 ## Ngày 14 — 26/12/2026 (làm 23/12, quy trình săn ốp Thứ 4 韩系治愈手机壳)
 - HÔM NAY CHẬM MỘT CHÚT (cũng không sao) — thỏ tai cụp ôm trà sữa trên mây hồng, nhóm Chữa lành pastel, slug `hom-nay-cham-mot-chut`, áo trắng/kem đẹp nhất. Video format: Window Phone Selfie One-Take (museaigen gallery, thích ứng sáng cửa sổ + nhấp trà sữa).
@@ -92,9 +94,14 @@ Mỗi đợt mẫu mới thêm: ngày, tiêu đề nguyên văn kèm dấu, nhó
 ## Thứ 6 — 25/12/2026 (quy trình săn ốp 复古漫画手机壳, làm trước 24/12)
 - ĐỌC TIẾP ĐI (chương sau hay hơn) — nhân vật kính tròn đọc truyện 3 ô giấy kem/đỏ gạch/xanh mực, nhóm Minh họa Gen Z, slug `doc-tiep-di`, áo trắng đẹp nhất / áo đen đọc rõ. Video Phim ngắn AI 3 cảnh Script-First: văn phòng chiều Thứ 6 gập laptop deadline → cafe lộ áo + ốp truyện tranh.
 - NEXT PANEL, PLEASE / つづく — robot thiếc retro cầm máy ảnh phim bấm nút chuyển cảnh, vàng mù tạt/xanh rêu, nhóm Minh họa Gen Z, slug `next-panel-please`, áo trắng đẹp nhất / áo đen đọc rõ. Video Phim ngắn AI 3 cảnh Script-First: hết pin xã hội bật chế độ máy bay → phố chiều lộ áo + ốp robot.
-- Catalog sau đợt: 22 mẫu / 10 nhóm; đã deploy + kiểm live 25/12/2026, cả 2 mẫu `available: true`, mockup phôi áo chụp thật 500px/y=715.
+- Catalog sau đợt: 22 mẫu / 10 nhóm; đã deploy máy chủ + kiểm live 25/12/2026, cả 2 mẫu `available: true`, mockup phôi áo chụp thật 500px/y=715.
 
 ## Thứ 6 — 25/12/2026 đợt 2 (Gemini sáng tạo, Muse kỹ thuật — quy trình Mục 0)
 - TỪ TỪ THÔI (GẤP LÀM GÌ) — vịt cổ điển đeo kính râm hút nước giữa tia sét, retro comic pop-art viền đen đậm, chữ vàng mù tạt, nhóm Minh họa Gen Z, slug `tu-tu-thoi`, áo trắng/kem đẹp nhất, áo đen đảo chữ phụ sang trắng kem.
 - PRESS START (NO WORK TODAY) — chó Shiba áo khoác varsity đeo tai nghe chơi máy game cầm tay, retro arcade comic thập niên 80, nhóm Minh họa Gen Z, slug `press-start-no-work`, đẹp đều áo trắng/đen, áo đen đảo chữ phụ sang trắng kem.
 - Catalog sau đợt: 24 mẫu / 10 nhóm.
+
+## Thứ 7 — 26/12/2026 (Dark Samurai — Gemini sáng tạo, Muse kỹ thuật — quy trình Mục 0)
+- BUSHIDO SPIRIT (サムライ · TOKYO) — chiến binh Samurai giáp đen ánh đỏ cầm kiếm đỏ rực, chữ dọc サムライ cùng TOKYO & BUSHIDO SPIRIT, nhóm Minh họa Gen Z, slug `bushido-crimson-blade`, đẹp đều áo đen & áo trắng (áo đen đảo chữ TOKYO, gạch chéo & BUSHIDO SPIRIT sang `#F4EEE4`), print 1765×2880px RGBA.
+- SAMURAI SOUL (侍の魂) — tranh mực tàu Sumi-e Nhật Bản chiến binh Samurai giáp đen giữa rừng kiếm trước mặt trời đỏ và đại tự 魂, chữ dọc SAMURAI SOUL & 侍の魂, nhóm Minh họa Gen Z, slug `samurai-soul-sumie`, áo trắng/kem đẹp nhất (áo đen đảo chữ phụ sang `#F4EEE4`), print 2127×2880px RGBA.
+- Catalog sau đợt: 26 mẫu / 10 nhóm; mockup phôi áo chụp thật 500px/y=715.
