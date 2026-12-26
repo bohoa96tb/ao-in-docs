@@ -2,12 +2,12 @@
 
 Nguồn sự thật chống trùng của dự án `ao-in-system`. Agent mới đọc file này trước khi chọn ý tưởng; làm mẫu mới xong cập nhật thêm một dòng vào đúng mục, kèm nhóm, từ triện và format video. Đối chiếu thêm metadata catalog trong kho private, `GET https://aoin.hsk30.xyz/api/catalog` và `used_ideas.md` cạnh skill (nhật ký ý tưởng săn mẫu từ ốp điện thoại Trung Quốc theo chu kỳ 7 chủ đề, mục 2A của SKILL.md — bắt buộc đọc trước khi lên ý tưởng, ghi bổ sung sau mỗi ngày 2 mẫu).
 
-Cập nhật lần cuối: 26/12/2026 (thêm 2 mẫu Thứ 7 Dark Samurai `bushido-crimson-blade`/`samurai-soul-sumie` từ Gemini; catalog 26 mẫu / 10 nhóm).
+Cập nhật lần cuối: 26/12/2026 (thêm 2 mẫu Chủ Nhật `chill-di-so-gi`/`byakko-fearless` theo công thức 2 tệp khách đối lập từ Gemini; catalog 28 mẫu / 10 nhóm).
 
 ## Trạng thái catalog/website (kiểm 26/12/2026)
 
-- Repo `master`: **26 mẫu**, 10 nhóm (mới nhất: `#25 bushido-crimson-blade`, `#26 samurai-soul-sumie`).
-- Live `https://aoin.hsk30.xyz/api/catalog` kiểm 26/12/2026 sau đợt này: **count 26**, đủ 10 nhóm, cả 26 mẫu `available: true`, giá áo 169.000đ.
+- Repo `master`: **28 mẫu**, 10 nhóm (mới nhất: `#27 chill-di-so-gi`, `#28 byakko-fearless`).
+- Live `https://aoin.hsk30.xyz/api/catalog` kiểm 26/12/2026 sau đợt này: **count 28**, đủ 10 nhóm, cả 28 mẫu `available: true`, giá áo 169.000đ.
 - Frontend frontend trang shop lấy chip nhóm động từ mẫu `available` trong `/api/catalog` (không hardcode nhóm), nên sau deploy 4 nhóm mới tự hiện và lọc được; test catalog có assert lọc đúng 1 mẫu cho từng nhóm mới.
 - Nhóm chuẩn chưa có mẫu: **Dark Aesthetic / Tối giản Á Đông**. Nhóm vừa dùng Ngày 12–13 (Ẩm thực, Cyber, Giấc Mơ, 3D Pop) tránh lặp ngay đợt kế tiếp nếu còn lựa chọn.
 - Format video gallery đã dùng (không dùng lại): outfit-change hard-cut, Underground Garage Hip-Hop Dance (Ngày 12); Christmas Car Toe-Tap Fashion, Cafe Selfie with Iced Latte (Ngày 13). Video người thật ~12 giây 720×1280–1080×1920 là mặc định; bản tạm mockup chỉ là dự phòng.
@@ -46,7 +46,7 @@ Cập nhật lần cuối: 26/12/2026 (thêm 2 mẫu Thứ 7 Dark Samurai `bushi
 - **Mèo thần tài — LÌ XÌ ĐI**, triện TẾT — mèo thần tài khăn đỏ ôm bao lì xì, hoa đào; nhóm live: Tết 2027.
 - Áo mèo tàu điện (video nhân vật, in trước + in lưng, giao 19/12) — chủ đề mèo đi tàu đã dùng.
 
-## Catalog (26 mẫu repo/live sau đợt 26/12 Thứ 7)
+## Catalog (28 mẫu repo/live sau đợt Chủ Nhật 27/12)
 
 | Slug | Tiêu đề | Nhóm | Ngày |
 |---|---|---|---|
@@ -76,6 +76,8 @@ Cập nhật lần cuối: 26/12/2026 (thêm 2 mẫu Thứ 7 Dark Samurai `bushi
 | press-start-no-work | PRESS START (NO WORK TODAY) | Minh họa Gen Z | 2026-12-25 |
 | bushido-crimson-blade | BUSHIDO SPIRIT (サムライ · TOKYO) | Minh họa Gen Z | 2026-12-26 |
 | samurai-soul-sumie | SAMURAI SOUL (侍の魂) | Minh họa Gen Z | 2026-12-26 |
+| chill-di-so-gi | CHILL ĐI SỢ GÌ (HẾT TIỀN TÍNH SAU) | Minh họa Gen Z | 2026-12-27 |
+| byakko-fearless | FEARLESS (白虎 · TOKYO) | Minh họa Gen Z | 2026-12-27 |
 
 ## Cách cập nhật log
 
@@ -105,3 +107,8 @@ Mỗi đợt mẫu mới thêm: ngày, tiêu đề nguyên văn kèm dấu, nhó
 - BUSHIDO SPIRIT (サムライ · TOKYO) — chiến binh Samurai giáp đen ánh đỏ cầm kiếm đỏ rực, chữ dọc サムライ cùng TOKYO & BUSHIDO SPIRIT, nhóm Minh họa Gen Z, slug `bushido-crimson-blade`, đẹp đều áo đen & áo trắng (áo đen đảo chữ TOKYO, gạch chéo & BUSHIDO SPIRIT sang `#F4EEE4`), print 1765×2880px RGBA.
 - SAMURAI SOUL (侍の魂) — tranh mực tàu Sumi-e Nhật Bản chiến binh Samurai giáp đen giữa rừng kiếm trước mặt trời đỏ và đại tự 魂, chữ dọc SAMURAI SOUL & 侍の魂, nhóm Minh họa Gen Z, slug `samurai-soul-sumie`, áo trắng/kem đẹp nhất (áo đen đảo chữ phụ sang `#F4EEE4`), print 2127×2880px RGBA.
 - Catalog sau đợt: 26 mẫu / 10 nhóm; mockup phôi áo chụp thật 500px/y=715.
+
+## Chủ Nhật — 27/12/2026 (Công thức 2 tệp khách đối lập — Gemini sáng tạo, Muse kỹ thuật — quy trình Mục 0)
+- CHILL ĐI SỢ GÌ (HẾT TIỀN TÍNH SAU) — Gu Nữ / Sticker Capybara đeo tai nghe hồng và kính tròn ngâm ly trà sữa trân châu, nhóm Minh họa Gen Z, slug `chill-di-so-gi`, áo trắng/kem & ốp dẻo trong đẹp nhất (áo đen đảo chữ phụ `(HẾT TIỀN TÍNH SAU)` sang `#F4EEE4`), print 2371×2880px RGBA.
+- FEARLESS (白虎 · TOKYO) — Gu Nam / tranh mực tàu Sumi-e Bạch Hổ gầm mắt đỏ lao ra từ mặt trời đỏ son kèm thư pháp 白虎 và chữ khối FEARLESS · TOKYO // NO LIMITS, nhóm Minh họa Gen Z, slug `byakko-fearless`, đẹp đều áo trắng/đen & in lưng A3 (áo đen đảo chữ phụ sang `#F4EEE4`), print 2003×2880px RGBA.
+- Catalog sau đợt: 28 mẫu / 10 nhóm; mockup phôi áo chụp thật 500px/y=715.
