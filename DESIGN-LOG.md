@@ -2,12 +2,12 @@
 
 Nguồn sự thật chống trùng của dự án `ao-in-system`. Agent mới đọc file này trước khi chọn ý tưởng; làm mẫu mới xong cập nhật thêm một dòng vào đúng mục, kèm nhóm, từ triện và format video. Đối chiếu thêm metadata catalog trong kho private, `GET https://aoin.hsk30.xyz/api/catalog` và `used_ideas.md` cạnh skill (nhật ký ý tưởng săn mẫu từ ốp điện thoại Trung Quốc theo chu kỳ 7 chủ đề, mục 2A của SKILL.md — bắt buộc đọc trước khi lên ý tưởng, ghi bổ sung sau mỗi ngày 2 mẫu).
 
-Cập nhật lần cuối: 26/12/2026 (thêm 2 mẫu Chủ Nhật `chill-di-so-gi`/`byakko-fearless` theo công thức 2 tệp khách đối lập từ Gemini; catalog 28 mẫu / 10 nhóm).
+Cập nhật lần cuối: 27/12/2026 (thêm 2 mẫu Thứ 2 28/12 `cu-xinh-dep-thoi`/`no-mercy-lucky-08` theo công thức 2 tệp khách đối lập từ Gemini; catalog 30 mẫu / 10 nhóm).
 
-## Trạng thái catalog/website (kiểm 26/12/2026)
+## Trạng thái catalog/website (kiểm 27/12/2026)
 
-- Repo `master`: **28 mẫu**, 10 nhóm (mới nhất: `#27 chill-di-so-gi`, `#28 byakko-fearless`).
-- Live `https://aoin.hsk30.xyz/api/catalog` kiểm 26/12/2026 sau đợt này: **count 28**, đủ 10 nhóm, cả 28 mẫu `available: true`, giá áo 169.000đ.
+- Repo `master`: **30 mẫu**, 10 nhóm (mới nhất: `#29 cu-xinh-dep-thoi`, `#30 no-mercy-lucky-08`).
+- Live `https://aoin.hsk30.xyz/api/catalog` kiểm 27/12/2026 sau đợt này: **count 30**, đủ 10 nhóm, cả 30 mẫu `available: true`, giá áo 169.000đ.
 - Frontend frontend trang shop lấy chip nhóm động từ mẫu `available` trong `/api/catalog` (không hardcode nhóm), nên sau deploy 4 nhóm mới tự hiện và lọc được; test catalog có assert lọc đúng 1 mẫu cho từng nhóm mới.
 - Nhóm chuẩn chưa có mẫu: **Dark Aesthetic / Tối giản Á Đông**. Nhóm vừa dùng Ngày 12–13 (Ẩm thực, Cyber, Giấc Mơ, 3D Pop) tránh lặp ngay đợt kế tiếp nếu còn lựa chọn.
 - Format video gallery đã dùng (không dùng lại): outfit-change hard-cut, Underground Garage Hip-Hop Dance (Ngày 12); Christmas Car Toe-Tap Fashion, Cafe Selfie with Iced Latte (Ngày 13). Video người thật ~12 giây 720×1280–1080×1920 là mặc định; bản tạm mockup chỉ là dự phòng.
@@ -46,7 +46,7 @@ Cập nhật lần cuối: 26/12/2026 (thêm 2 mẫu Chủ Nhật `chill-di-so-g
 - **Mèo thần tài — LÌ XÌ ĐI**, triện TẾT — mèo thần tài khăn đỏ ôm bao lì xì, hoa đào; nhóm live: Tết 2027.
 - Áo mèo tàu điện (video nhân vật, in trước + in lưng, giao 19/12) — chủ đề mèo đi tàu đã dùng.
 
-## Catalog (28 mẫu repo/live sau đợt Chủ Nhật 27/12)
+## Catalog (30 mẫu repo/live sau đợt Thứ 2 28/12)
 
 | Slug | Tiêu đề | Nhóm | Ngày |
 |---|---|---|---|
@@ -78,6 +78,8 @@ Cập nhật lần cuối: 26/12/2026 (thêm 2 mẫu Chủ Nhật `chill-di-so-g
 | samurai-soul-sumie | SAMURAI SOUL (侍の魂) | Minh họa Gen Z | 2026-12-26 |
 | chill-di-so-gi | CHILL ĐI SỢ GÌ (HẾT TIỀN TÍNH SAU) | Minh họa Gen Z | 2026-12-27 |
 | byakko-fearless | FEARLESS (白虎 · TOKYO) | Minh họa Gen Z | 2026-12-27 |
+| cu-xinh-dep-thoi | CỨ XINH ĐẸP THÔI (CHUYỆN KHÁC KỆ ĐI) | Minh họa Gen Z | 2026-12-28 |
+| no-mercy-lucky-08 | NO MERCY (東京 // LUCKY 08) | Minh họa Gen Z | 2026-12-28 |
 
 ## Cách cập nhật log
 
@@ -112,3 +114,8 @@ Mỗi đợt mẫu mới thêm: ngày, tiêu đề nguyên văn kèm dấu, nhó
 - CHILL ĐI SỢ GÌ (HẾT TIỀN TÍNH SAU) — Gu Nữ / Sticker Capybara đeo tai nghe hồng và kính tròn ngâm ly trà sữa trân châu, nhóm Minh họa Gen Z, slug `chill-di-so-gi`, áo trắng/kem & ốp dẻo trong đẹp nhất (áo đen đảo chữ phụ `(HẾT TIỀN TÍNH SAU)` sang `#F4EEE4`), print 2371×2880px RGBA.
 - FEARLESS (白虎 · TOKYO) — Gu Nam / tranh mực tàu Sumi-e Bạch Hổ gầm mắt đỏ lao ra từ mặt trời đỏ son kèm thư pháp 白虎 và chữ khối FEARLESS · TOKYO // NO LIMITS, nhóm Minh họa Gen Z, slug `byakko-fearless`, đẹp đều áo trắng/đen & in lưng A3 (áo đen đảo chữ phụ sang `#F4EEE4`), print 2003×2880px RGBA.
 - Catalog sau đợt: 28 mẫu / 10 nhóm; mockup phôi áo chụp thật 500px/y=715.
+
+## Thứ 2 — 28/12/2026 (sản xuất 27/12 — Công thức 2 tệp khách đối lập — Gemini sáng tạo, Muse kỹ thuật — quy trình Mục 0)
+- CỨ XINH ĐẸP THÔI (CHUYỆN KHÁC KỆ ĐI) — Gu Nữ / Boutique Hàn-1688 nơ ruy-băng hồng phấn vẽ tay đính hoa cúc nhỏ nằm giữa vòng chữ Serif cao cấp, nhóm Minh họa Gen Z, slug `cu-xinh-dep-thoi`, cực sang trên áo trắng/kem & ốp dẻo trong (áo đen đảo vòng chữ sang `#F4EEE4`), print 2858×2880px RGBA.
+- NO MERCY (東京 // LUCKY 08) — Gu Nam / In lưng streetwear ZOZOTOWN bi số 8 mực manga halftone bốc lửa đỏ cùng hai viên xúc xắc, chữ cọ đường phố NO MERCY, chữ dọc 東京 và dòng TOKYO // LUCKY 08, nhóm Minh họa Gen Z, slug `no-mercy-lucky-08`, cực cháy trên áo trắng/đen & in lưng A3 (áo đen đảo chữ NO MERCY, 東京 & TOKYO // LUCKY 08 sang `#F4EEE4`), print 2505×2880px RGBA.
+- Catalog sau đợt: 30 mẫu / 10 nhóm; mockup phôi áo chụp thật 500px/y=715.
