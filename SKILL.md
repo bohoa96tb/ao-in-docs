@@ -182,7 +182,7 @@ Chuẩn dấu triện đỏ (chủ shop chốt 22/12/2026, thay mọi kiểu cũ
 
    *Định nghĩa 7 trường phái:*
    - **`[1]` Tự trào tỉnh bơ (Deadpan):** Mặt tỉnh bơ nói câu cà khịa chính mình (lười, hết tiền, deadline), không la hét — cười vì quá thật.
-   - **`[2]` Hiểu lầm trớ trêu (Misunderstanding):** Câu mở đầu lấp lửng tưởng tỏ tình/khen mình/tặng quà, giây cuối giơ áo hoặc ốp mới vỡ lẽ nói chuyện khác.
+   - **`[2]` Hiểu lầm trớ trêu (Misunderstanding):** Câu mở đầu lấp lửng tưởng tỏ tình/khen mình/tặng quà, giây cuối giơ áo hoặc ốp mới vỡ lẽ nói chuyện khác; ưu tiên mô-típ **"Hiểu đúng nghĩa đen"** (Thứ 3 V1 Couple Day & Thứ 7 V2 Gu Nam — xem quy chuẩn chi tiết ở mục 3 bên dưới).
    - **`[3]` Kỳ vọng vs. Thực tế (Expectation vs. Reality):** 3 giây đầu diễn sâu cực sang/chữa lành/ngầu đúng vibe áo → giây thứ 6 bị 1 chi tiết đời thường cực phèn phá vỡ.
    - **`[4]` Lý sự cùn / Lật kèo vô lý (Absurd Logic):** Dùng lập luận "nghe sai sai mà lại hợp lý" theo hình áo để biện minh chuyện chốt đơn/cá cược làm đối phương cứng họng.
    - **`[5]` Interview Stamp (Phỏng vấn Đóng dấu):** Phỏng vấn nhanh 1 nhân vật ngồi cố định mặc áo in rõ nét (Thứ 3 V2: phỏng vấn tình cảm/cặp đôi nối tiếp mạch V1; Thứ 6 V1: phỏng vấn công sở/đời sống/drama nhẹ); giọng ngoài khung hình hỏi nhanh → nhân vật nhìn thẳng camera mặt tỉnh bơ (*deadpan*) chốt 1 câu gắt → đứng hình đen trắng tương phản cao & đóng con dấu đỏ nghiêng (`HỢP LÝ` / `CHÍ MẠNG` / `KHÔNG CÃI ĐƯỢC`).
@@ -201,6 +201,13 @@ Chuẩn dấu triện đỏ (chủ shop chốt 22/12/2026, thay mọi kiểu cũ
    - Luôn ghi rõ **`[Tên nhân vật] + [Sắc thái giọng nói & biểu cảm]`** ngay trước từng câu thoại đặt trong ngoặc kép (ví dụ: `deadpan`, `teasingly`, `warmly laughing`, `panicked`) để giọng đọc có cảm xúc tự nhiên, không đều đều.
    - Luôn chỉ định rõ **âm thanh nền đời thực nhẹ nhàng** (tiếng quán cà phê xa, tiếng phố tối êm, không gian phòng yên tĩnh) và nêu rõ **KHÔNG chèn tiếng cười giả (`no laugh track`)** hay nhạc nền át thoại.
    - **Bắt buộc chờ Hoa chốt cả 2 ảnh 2K và 2 kịch bản** rồi mới tiến hành dựng **Video 1 (Gu Nữ)** → Hoa nhắn **"Tiếp"** mới dựng **Video 2 (Gu Nam)**.
+   - **Quy chuẩn thực thi cho mô-típ ưu tiên "Hiểu đúng nghĩa đen" — slot `[2] Misunderstanding` (Thứ 3 · V1 Couple Day & Thứ 7 · V2 Gu Nam, 10s full-screen `9:16`):**
+     - **Nguyên tắc chống xung đột & an toàn:** Chỉ quay **1 cảnh liên tục 10 giây** tại bàn làm việc / bàn ăn / quán cà phê (**KHÔNG** chuyển bối cảnh thứ 2, **KHÔNG** dùng tình huống liên quan trẻ em hay hành động bạo lực). Với **Thứ 3 · V1**, vẫn giữ nguyên chuẩn **Couple Day** (*Editorial B&W + ZOZOTOWN Framed Box*, tách đôi nửa Nữ nhìn sang phải / nửa Nam nhìn sang trái).
+     - **Quy trình ảnh 2 bước:** Turn 1 tạo file in DTF `2K 3:4 #FFFFFF` → Turn 2/3 dùng làm ảnh tham chiếu tạo **Starting Frame full màn hình `9:16`** (2 nhân vật + tối đa 1 đạo cụ đơn giản như tờ giấy trắng A4, áo in rõ nét) rồi đưa vào Veo.
+     - **Nhịp 10 giây (áp dụng chuẩn Diễn xuất 2 cực & Âm thanh nhấn):**
+       - `0–3.8s`: Nhân vật A hốt hoảng/căng thẳng (nhíu chặt lông mày, nói gấp, cử chỉ tay rõ) hỏi về một hậu quả oái oăm vừa xảy ra.
+       - `3.8–7.0s`: Nhân vật B (mặc áo in khớp chủ đề, vd *"LÀM ĐÚNG QUY TRÌNH"*, *"NGHE LỜI VỢ SỐ MỘT"*) chớp mắt ngây thơ, vỗ nhẹ ngực áo, cười tươi tự hào giải thích rằng mình đã làm đúng… theo nghĩa đen câu dặn.
+       - `7.0–10.0s`: Tiếng *record-scratch* + *heavy low bass thud* đập đúng giây thứ 7 → Nhân vật A đứng hình trợn mắt câm lặng bất lực (buông thõng tay / ôm trán lắc đầu), trong khi Nhân vật B vẫn gật gù cười tươi tự hào không hay biết gì. Không *laugh track*, không phụ đề AI trôi nổi.
    - **Quy chuẩn thực thi riêng cho định dạng `[5] Interview Stamp` (Phỏng vấn Đóng dấu — Thứ 3 V2 & Thứ 6 V1):**
      - **Bố cục toàn màn hình `9:16`:** Dựng full màn hình dọc `9:16` tự nhiên như video bình thường (**KHÔNG đóng khung đen, KHÔNG bo góc `4:5`**).
      - **Nguyên lý tạo ảnh 2 bước:** (1) Turn 1 vẫn tạo file in DTF gốc **2K tỷ lệ `3:4` nền `#FFFFFF`** theo đúng phong cách nghệ thuật & typography của ngày đó để Muse tách nền, in áo/ốp và lên catalog; (2) khi sang bước tạo video cho slot `[5]`, dùng **chính file DTF `3:4` vừa duyệt làm ảnh tham chiếu** để tạo 1 ảnh khung mở đầu (**Starting Frame full màn hình `9:16`**): **1 nhân vật** ngồi cố định (góc trung cảnh từ eo/ngực trở lên, chừa khoảng trống thoáng trên đầu để hậu kỳ thêm phụ đề nếu cần), mặc áo in hình rõ nét, đọc được ngay và khớp chủ đề câu hỏi; sau đó đưa ảnh này vào Veo.
