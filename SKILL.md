@@ -24,7 +24,7 @@ Kho tài liệu công khai: **https://github.com/bohoa96tb/ao-in-docs** (nhánh 
     - **6 ngày (Thứ 2, 4, 5, 6, 7, Chủ Nhật) — 2 phong cách độc lập:**
       - **Video 1 / Ảnh 1 (13:30 JST / 11:30 VN — Gu Nữ · 2 nhân vật nữ xinh xắn người Việt ~25–26 tuổi):** tối ưu cho **Áo Trắng/Kem & Ốp dẻo trong**, bám đúng nét vẽ + phông chữ nghệ thuật của từng thứ trong mục 2A.
       - **Video 2 / Ảnh 2 (21:30 JST / 19:30 VN — Gu Nam / Local Brand · 1 nam điển trai + 1 nữ xinh xắn người Việt ~25–26 tuổi):** tỉ lệ người thật **KHÔNG chibi**, tối ưu cho **Áo Đen/Trắng & In lưng A3**, bám đúng nét vẽ + phông chữ nghệ thuật của từng thứ trong mục 2A.
-    - **Ngoại lệ duy nhất — Thứ 3 "Ngày Áo Đôi & Ốp Đôi (Couple Day)":** Ảnh 1 (13:30 · vế Nữ) và Ảnh 2 (21:30 · vế Nam) dùng chung **1 bộ đồ họa đồng bộ** (*Editorial B&W + ZOZOTOWN Framed Box*, phối font Serif + Script, nhân vật tỉ lệ thực không chibi, con dấu đỏ nhỏ góc dưới phải) để khách mua đủ cặp áo đôi hoặc ốp đôi; 2 video vẫn tách 2 góc nhìn (Video 1: 2 nữ · Hiểu lầm trớ trêu; Video 2: 1 nam + 1 nữ · POV).
+    - **Ngoại lệ duy nhất — Thứ 3 "Ngày Áo Đôi & Ốp Đôi (Couple Day)":** Ảnh 1 (13:30 · vế Nữ) và Ảnh 2 (21:30 · vế Nam) dùng chung **1 bộ đồ họa đồng bộ** (*Editorial B&W + ZOZOTOWN Framed Box*, phối font Serif + Script, nhân vật tỉ lệ thực không chibi, con dấu đỏ nhỏ góc dưới phải) để khách mua đủ cặp áo đôi hoặc ốp đôi; 2 video vẫn tách 2 góc nhìn (Video 1: 2 nữ · `[2]` Hiểu lầm trớ trêu; Video 2: `[5]` Interview Stamp — phỏng vấn tình cảm/cặp đôi nối tiếp mạch V1 bằng vế Nam).
     - **Dùng chung file DTF cho Áo & Ốp lưng trong TPU:** không vẽ file riêng cho ốp; giữ bố cục gọn ở giữa, nét đậm, chữ to rõ để thu nhỏ dưới cụm camera iPhone vẫn sắc nét.
   - **Bước 2 & 3 (chỉ chạy sau khi Hoa chốt):** dựng lần lượt **Video 1** + 5 caption đa nền tảng, rồi **Video 2** + 5 caption đa nền tảng + **2 nhắc lịch Google Tasks (13:30 JST & 21:30 JST)** + **đoạn lệnh bàn giao cho Muse** (kèm tóm tắt 2 kịch bản video).
   - **Quy tắc gắn link đa nền tảng:** TikTok, Facebook Reels, Instagram Reels, YouTube Shorts **KHÔNG gắn URL trong caption** (đặt link `https://aoin.hsk30.xyz/?mau=<slug>` ở bình luận ghim / bio); riêng **Threads** gắn link bấm trực tiếp ngay trong caption.
@@ -79,7 +79,7 @@ Tám nhóm mẫu chuẩn để chọn ý tưởng và phân loại khi đưa lê
   - **Video 2 / Ảnh 2 (21:30 JST / 19:30 VN — Gu Nam / Local Brand · 1 nam + 1 nữ ~25–26 tuổi · tỉ lệ thật KHÔNG chibi · tối ưu Áo Đen/Trắng & In lưng A3).**
 - **Ngoại lệ duy nhất trong tuần — Thứ 3 là "Ngày Áo Đôi & Ốp Đôi (Couple Day)":**
   - Ảnh 1 (13:30 · **vế Nữ**) và Ảnh 2 (21:30 · **vế Nam**) dùng chung **1 bộ đồ họa đồng bộ**: **Editorial B&W + ZOZOTOWN Framed Box** (phối font Serif + Script, minh họa nhân vật tỉ lệ thực **KHÔNG chibi**, con dấu đỏ nhỏ góc dưới phải) để khách mua đủ cặp áo đôi hoặc ốp đôi trên storefront.
-  - 2 video Thứ 3 vẫn tách 2 góc nhìn: **Video 1** (2 bạn nữ · kiểu hài `[2]` Hiểu lầm trớ trêu) giới thiệu vế Nữ; **Video 2** (1 nam + 1 nữ · kiểu hài `[5]` POV / Miệng nói khác nội tâm) lật kèo bằng vế Nam.
+  - 2 video Thứ 3 vẫn tách 2 góc nhìn: **Video 1** (2 bạn nữ · kiểu hài `[2]` Hiểu lầm trớ trêu) giới thiệu vế Nữ; **Video 2** (kiểu hài `[5]` Interview Stamp — phỏng vấn tình cảm/cặp đôi, nối tiếp trực tiếp mạch câu chuyện & cặp áo đôi với V1 bằng vế Nam).
 
 | Thứ | Ảnh 1 — Gu Nữ (Áo Trắng/Kem & Ốp dẻo trong) | Ảnh 2 — Gu Nam / Local Brand (Tỉ lệ thật KHÔNG chibi · Áo Đen/Trắng & In lưng A3) |
 |---|---|---|
@@ -173,10 +173,10 @@ Chuẩn dấu triện đỏ (chủ shop chốt 22/12/2026, thay mọi kiểu cũ
 | Thứ | Video 1 — Gu Nữ (13:30 JST) | Video 2 — Gu Nam (21:30 JST) |
 |---|---|---|
 | **Thứ 2** | `[1]` Tự trào tỉnh bơ (Deadpan) | `[4]` Lý sự cùn / Lật kèo vô lý (Absurd Logic) |
-| **Thứ 3 *(Couple Day)*** | `[2]` Hiểu lầm trớ trêu (Misunderstanding) · *2 bạn nữ giới thiệu vế Nữ* | `[5]` POV / Miệng nói khác nội tâm (POV Contrast) · *1 nam + 1 nữ lật kèo vế Nam* |
+| **Thứ 3 *(Couple Day)*** | `[2]` Hiểu lầm trớ trêu (Misunderstanding) · *2 bạn nữ giới thiệu vế Nữ* | `[5]` Interview Stamp (Phỏng vấn Đóng dấu) · *phỏng vấn tình cảm/cặp đôi nối tiếp mạch V1* |
 | **Thứ 4** | `[3]` Kỳ vọng vs. Thực tế (Expectation vs. Reality) | `[6]` Flex ngược / Bóc giá (Reverse Flex) |
 | **Thứ 5** | `[4]` Lý sự cùn / Lật kèo vô lý (Absurd Logic) | `[7]` Lời thề gặp cám dỗ (Instant Betrayal) |
-| **Thứ 6** | `[5]` POV / Miệng nói khác nội tâm (POV Contrast) | `[1]` Tự trào tỉnh bơ (Deadpan) |
+| **Thứ 6** | `[5]` Interview Stamp (Phỏng vấn Đóng dấu) · *phỏng vấn công sở/đời sống/drama nhẹ* | `[1]` Tự trào tỉnh bơ (Deadpan) |
 | **Thứ 7** | `[6]` Flex ngược / Bóc giá (Reverse Flex) | `[2]` Hiểu lầm trớ trêu (Misunderstanding) |
 | **Chủ Nhật** | `[7]` Lời thề gặp cám dỗ (Instant Betrayal) | `[3]` Kỳ vọng vs. Thực tế (Expectation vs. Reality) |
 
@@ -185,7 +185,7 @@ Chuẩn dấu triện đỏ (chủ shop chốt 22/12/2026, thay mọi kiểu cũ
    - **`[2]` Hiểu lầm trớ trêu (Misunderstanding):** Câu mở đầu lấp lửng tưởng tỏ tình/khen mình/tặng quà, giây cuối giơ áo hoặc ốp mới vỡ lẽ nói chuyện khác.
    - **`[3]` Kỳ vọng vs. Thực tế (Expectation vs. Reality):** 3 giây đầu diễn sâu cực sang/chữa lành/ngầu đúng vibe áo → giây thứ 6 bị 1 chi tiết đời thường cực phèn phá vỡ.
    - **`[4]` Lý sự cùn / Lật kèo vô lý (Absurd Logic):** Dùng lập luận "nghe sai sai mà lại hợp lý" theo hình áo để biện minh chuyện chốt đơn/cá cược làm đối phương cứng họng.
-   - **`[5]` POV / Miệng nói khác nội tâm (POV Contrast):** Góc máy sát trực diện như người xem đang đối thoại — miệng nói lịch sự nhưng chữ trên áo/ốp tố cáo suy nghĩ thật.
+   - **`[5]` Interview Stamp (Phỏng vấn Đóng dấu):** Phỏng vấn nhanh 1 nhân vật ngồi cố định mặc áo in rõ nét (Thứ 3 V2: phỏng vấn tình cảm/cặp đôi nối tiếp mạch V1; Thứ 6 V1: phỏng vấn công sở/đời sống/drama nhẹ); giọng ngoài khung hình hỏi nhanh → nhân vật nhìn thẳng camera mặt tỉnh bơ (*deadpan*) chốt 1 câu gắt → đứng hình đen trắng tương phản cao & đóng con dấu đỏ nghiêng (`HỢP LÝ` / `CHÍ MẠNG` / `KHÔNG CÃI ĐƯỢC`).
    - **`[6]` Flex ngược / Bóc giá (Reverse Flex):** Cố khoe áo/gu đắt tiền hoặc tay chơi thứ thiệt → người kia giơ ốp đồng bộ bóc giá thật (169k/59k/189k) hoặc bóc sự thật phũ phàng.
    - **`[7]` Lời thề gặp cám dỗ (Instant Betrayal):** Mạnh miệng tuyên bố nguyên tắc sống gắn với hình áo → đúng 3 giây sau gặp điểm yếu chí mạng là quay xe 180 độ ngay lập tức.
 
@@ -201,9 +201,16 @@ Chuẩn dấu triện đỏ (chủ shop chốt 22/12/2026, thay mọi kiểu cũ
    - Luôn ghi rõ **`[Tên nhân vật] + [Sắc thái giọng nói & biểu cảm]`** ngay trước từng câu thoại đặt trong ngoặc kép (ví dụ: `deadpan`, `teasingly`, `warmly laughing`, `panicked`) để giọng đọc có cảm xúc tự nhiên, không đều đều.
    - Luôn chỉ định rõ **âm thanh nền đời thực nhẹ nhàng** (tiếng quán cà phê xa, tiếng phố tối êm, không gian phòng yên tĩnh) và nêu rõ **KHÔNG chèn tiếng cười giả (`no laugh track`)** hay nhạc nền át thoại.
    - **Bắt buộc chờ Hoa chốt cả 2 ảnh 2K và 2 kịch bản** rồi mới tiến hành dựng **Video 1 (Gu Nữ)** → Hoa nhắn **"Tiếp"** mới dựng **Video 2 (Gu Nam)**.
+   - **Quy chuẩn thực thi riêng cho định dạng `[5] Interview Stamp` (Phỏng vấn Đóng dấu — Thứ 3 V2 & Thứ 6 V1):**
+     - **Bố cục toàn màn hình `9:16`:** Dựng full màn hình dọc `9:16` tự nhiên như video bình thường (**KHÔNG đóng khung đen, KHÔNG bo góc `4:5`**).
+     - **Nguyên lý tạo ảnh 2 bước:** (1) Turn 1 vẫn tạo file in DTF gốc **2K tỷ lệ `3:4` nền `#FFFFFF`** theo đúng phong cách nghệ thuật & typography của ngày đó để Muse tách nền, in áo/ốp và lên catalog; (2) khi sang bước tạo video cho slot `[5]`, dùng **chính file DTF `3:4` vừa duyệt làm ảnh tham chiếu** để tạo 1 ảnh khung mở đầu (**Starting Frame full màn hình `9:16`**): **1 nhân vật** ngồi cố định (góc trung cảnh từ eo/ngực trở lên, chừa khoảng trống thoáng trên đầu để hậu kỳ thêm phụ đề nếu cần), mặc áo in hình rõ nét, đọc được ngay và khớp chủ đề câu hỏi; sau đó đưa ảnh này vào Veo.
+     - **Nhịp 10 giây (Veo):**
+       - `0–2.5s`: Giọng người hỏi ngoài khung hình (nam hỏi nữ hoặc nữ hỏi nam), hỏi nhanh tự nhiên bằng tiếng Việt, âm thanh môi trường nhẹ.
+       - `2.5–5.5s`: Nhân vật quay nhìn thẳng camera, giữ mặt tỉnh bơ (*deadpan*) trả lời 1 câu chốt ngắn gọn bằng tiếng Việt tự nhiên.
+       - `5.5–10s`: Khung hình đột ngột đứng hình chuyển đen trắng độ tương phản cao, đóng con dấu đỏ nghiêng có hiệu ứng mực dấu (`HỢP LÝ`, `CHÍ MẠNG`, hoặc `KHÔNG CÃI ĐƯỢC`) vào vùng giữa-dưới màn hình kèm tiếng nhạc chốt hài kịch tính, giữ tĩnh đến hết clip. **Không chèn tiếng cười giả (`laugh track`), không để AI tự sinh phụ đề trôi nổi.**
 
 4. **Tần suất Chủ đề Cốt truyện & Mô phỏng Video Viral (trên 14 video/tuần):**
-   - **Drama nhẹ (công sở, bạn thân, hóng chuyện, cà khịa vui):** **2–3 video/tuần (~20%)** — cố định **Thứ 2 V1 (Deadpan)**, mở rộng tùy chọn **Thứ 3 V1** hoặc **Thứ 6 V1 (Retro Comic + POV)**.
+   - **Drama nhẹ (công sở, bạn thân, hóng chuyện, cà khịa vui):** **2–3 video/tuần (~20%)** — cố định **Thứ 2 V1 (Deadpan)**, mở rộng tùy chọn **Thứ 3 V1** hoặc **Thứ 6 V1 (Retro Comic + `[5]` Interview Stamp)**.
    - **Tình cảm / Áo đôi:** **2–3 video/tuần (~20%)** — cố định **Thứ 3 (V1 + V2 — Couple Day)**, mở rộng tùy chọn **Thứ 5 V2** hoặc **Chủ Nhật V2**.
    - **Các chủ đề đời sống / streetwear / flex ngược / tự trào khác:** **8–10 video/tuần (~60%)**.
    - **Nguyên tắc Viral Modeling:** khi lấy cảm hứng từ video nhiều view (TikTok VN / Douyin / Reels / Shorts), chỉ bóc **hook hình ảnh 0–2s + cấu trúc lật kèo + nhịp cảm xúc**, đổi hoàn toàn vỏ sang bối cảnh AoIn sao cho **câu chữ/hình in trên áo là nút thắt chốt** (bỏ áo đi sẽ mất ý nghĩa). **Tránh** lồng bán hàng gượng vào chủ đề "việc tốt" và **tránh** dàn dựng cảnh hành động phức tạp ("anh hùng") trong khuôn 10 giây 1 cú máy.
