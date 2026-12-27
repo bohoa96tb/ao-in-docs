@@ -186,7 +186,7 @@ Chuẩn dấu triện đỏ (chủ shop chốt 22/12/2026, thay mọi kiểu cũ
    - **`[3]` Kỳ vọng vs. Thực tế (Expectation vs. Reality):** 3 giây đầu diễn sâu cực sang/chữa lành/ngầu đúng vibe áo → giây thứ 6 bị 1 chi tiết đời thường cực phèn phá vỡ.
    - **`[4]` Lý sự cùn / Lật kèo vô lý (Absurd Logic):** Dùng lập luận "nghe sai sai mà lại hợp lý" theo hình áo để biện minh chuyện chốt đơn/cá cược làm đối phương cứng họng.
    - **`[5]` Interview Stamp (Phỏng vấn Đóng dấu):** Phỏng vấn nhanh 1 nhân vật ngồi cố định mặc áo in rõ nét (Thứ 3 V2: phỏng vấn tình cảm/cặp đôi nối tiếp mạch V1; Thứ 6 V1: phỏng vấn công sở/đời sống/drama nhẹ); giọng ngoài khung hình hỏi nhanh → nhân vật nhìn thẳng camera mặt tỉnh bơ (*deadpan*) chốt 1 câu gắt → đứng hình đen trắng tương phản cao & đóng con dấu đỏ nghiêng (`HỢP LÝ` / `CHÍ MẠNG` / `KHÔNG CÃI ĐƯỢC`).
-   - **`[6]` Flex ngược / Bóc giá (Reverse Flex):** Cố khoe áo/gu đắt tiền hoặc tay chơi thứ thiệt → người kia giơ ốp đồng bộ bóc giá thật (169k/59k/189k) hoặc bóc sự thật phũ phàng.
+   - **`[6]` Flex ngược / Bóc giá (Reverse Flex):** Cố khoe áo/gu đắt tiền hoặc tay chơi thứ thiệt → người kia giơ ốp đồng bộ bóc giá thật (169k/59k/189k) hoặc bóc sự thật phũ phàng; gồm cả mô-típ **"Cầm đèn chạy trước loa"** (Thứ 4 V2 & Thứ 7 V1 — xem quy chuẩn chi tiết ở mục 3 bên dưới).
    - **`[7]` Lời thề gặp cám dỗ (Instant Betrayal):** Mạnh miệng tuyên bố nguyên tắc sống gắn với hình áo → đúng 3 giây sau gặp điểm yếu chí mạng là quay xe 180 độ ngay lập tức.
 
 2. **Quy tắc viết thoại tiếng Việt tự nhiên (tránh giọng quảng cáo & lỗi đọc AI):**
@@ -208,6 +208,20 @@ Chuẩn dấu triện đỏ (chủ shop chốt 22/12/2026, thay mọi kiểu cũ
        - `0–2.5s`: Giọng người hỏi ngoài khung hình (nam hỏi nữ hoặc nữ hỏi nam), hỏi nhanh tự nhiên bằng tiếng Việt, âm thanh môi trường nhẹ.
        - `2.5–5.5s`: Nhân vật quay nhìn thẳng camera, giữ mặt tỉnh bơ (*deadpan*) trả lời 1 câu chốt ngắn gọn bằng tiếng Việt tự nhiên.
        - `5.5–10s`: Khung hình đột ngột đứng hình chuyển đen trắng độ tương phản cao, đóng con dấu đỏ nghiêng có hiệu ứng mực dấu (`HỢP LÝ`, `CHÍ MẠNG`, hoặc `KHÔNG CÃI ĐƯỢC`) vào vùng giữa-dưới màn hình kèm tiếng nhạc chốt hài kịch tính, giữ tĩnh đến hết clip. **Không chèn tiếng cười giả (`laugh track`), không để AI tự sinh phụ đề trôi nổi.**
+   - **Quy chuẩn thực thi cho mô-típ "Cầm đèn chạy trước loa" — slot `[6] Reverse Flex` (Thứ 4 · V2 Gu Nam & Thứ 7 · V1 Gu Nữ, 10s full-screen `9:16`):**
+     - **Nguyên lý tạo ảnh 2 bước:** Turn 1 tạo file in DTF `2K 3:4 #FFFFFF` → Turn 2/3 dùng làm ảnh tham chiếu tạo **Starting Frame full màn hình `9:16`** (2 nhân vật ngồi cố định trên sofa/quán cà phê, áo in rõ nét hướng thẳng camera) rồi đưa vào Veo.
+     - **Nhịp 10 giây:**
+       - `0–2.8s`: Giọng tivi/điện thoại ngoài khung đọc khảo sát vế 1 (nghiêm túc/khẩn trương) → người ngồi cạnh nheo mắt nghi ngờ liếc sang.
+       - `2.8–5.0s`: Nhân vật mặc áo in vội chồm tới, vỗ ngực chỉ vào hình áo, cười tự đắc quá lố và nói nhanh đầy hào hứng (*"Anh/Tao thuộc 20% còn lại!"*) → người ngồi cạnh giãn mặt mỉm cười tin tưởng.
+       - `5.0–7.5s`: Ngắt nửa giây căng thẳng → giọng loa đọc gắt vế 2 bóc phốt cực sốc (đủ độ "gắt" để tạo phản ứng mạnh, không hiền/xã giao).
+       - `7.5–10.0s`: Tiếng *record-scratch* + *bass thud* trầm đập đúng cú lật → người ngồi cạnh tắt nụ cười ngay lập tức, quay phắt đầu trừng mắt sầm mặt; nhân vật chính giật bắn người rụt về sau, trợn mắt há hốc, xua hai tay thanh minh trong câm lặng hoảng hốt (**KHÔNG** tát/đánh để tránh lỗi tay và chính sách).
+   - **Quy tắc bắt buộc về Diễn xuất & Cảm xúc chi tiết cho MỌI prompt Veo (áp dụng chung cả 7 ngày):**
+     - **Cấm mô tả diễn xuất nhạt/chung chung** kiểu *"mỉm cười nhẹ"*, *"tỏ ra ngạc nhiên"*, *"phản ứng hài hước"*.
+     - Mọi kịch bản và prompt Veo phải ghi rõ **từng mốc giây** với **4 lớp chi tiết**:
+       1. **Tương phản cảm xúc 2 cực:** (ví dụ: *hớn hở vội vã tự đắc* → *giật thót tái mặt hoảng hốt*; hoặc *mặt tỉnh rụi bất cần* → *bạn nghe đơ người nheo mắt hoang mang*).
+       2. **Vi biểu cảm & ngôn ngữ cơ thể cụ thể:** ánh mắt (nheo mắt, trợn mắt, liếc sắc lẹm), chuyển động đầu (quay phắt, ngẩng lên nhẩm tính), hành động tay (vỗ ngực, đếm ngón tay, xua tay hoảng hốt, rụt người).
+       3. **Sắc thái giọng nói:** tốc độ (nói gấp, chậm rãi, nhấn từng chữ), âm lượng và thái độ (tự tin thái quá, tỉnh bơ, hoang mang, khẩn trương).
+       4. **Điểm nhấn âm thanh tại cú twist:** nhịp ngắt nửa giây (*tense beat*), *record-scratch*, *heavy bass thud*, hoặc *comedic musical sting* (vẫn cấm tiếng cười giả *laugh track* và phụ đề AI trôi nổi).
 
 4. **Tần suất Chủ đề Cốt truyện & Mô phỏng Video Viral (trên 14 video/tuần):**
    - **Drama nhẹ (công sở, bạn thân, hóng chuyện, cà khịa vui):** **2–3 video/tuần (~20%)** — cố định **Thứ 2 V1 (Deadpan)**, mở rộng tùy chọn **Thứ 3 V1** hoặc **Thứ 6 V1 (Retro Comic + `[5]` Interview Stamp)**.
