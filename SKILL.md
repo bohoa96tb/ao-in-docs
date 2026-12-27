@@ -172,16 +172,16 @@ Chuẩn dấu triện đỏ (chủ shop chốt 22/12/2026, thay mọi kiểu cũ
 
 | Thứ | Video 1 — Gu Nữ (13:30 JST) | Video 2 — Gu Nam (21:30 JST) |
 |---|---|---|
-| **Thứ 2** | `[1]` Tự trào tỉnh bơ (Deadpan) | `[4]` Lý sự cùn / Lật kèo vô lý (Absurd Logic) |
+| **Thứ 2** | `[1]` Deadpan — Áo nói hộ lòng (Silent Reaction) · *Drama nhẹ công sở / áp lực deadline / đời thường* | `[4]` Lý sự cùn / Lật kèo vô lý (Absurd Logic) |
 | **Thứ 3 *(Couple Day)*** | `[2]` Hiểu lầm trớ trêu (Misunderstanding) · *2 bạn nữ giới thiệu vế Nữ* | `[5]` Interview Stamp (Phỏng vấn Đóng dấu) · *phỏng vấn tình cảm/cặp đôi nối tiếp mạch V1* |
 | **Thứ 4** | `[3]` Kỳ vọng vs. Thực tế (Expectation vs. Reality) | `[6]` Flex ngược / Bóc giá (Reverse Flex) |
 | **Thứ 5** | `[4]` Lý sự cùn / Lật kèo vô lý (Absurd Logic) | `[7]` Lời thề gặp cám dỗ (Instant Betrayal) |
-| **Thứ 6** | `[5]` Interview Stamp (Phỏng vấn Đóng dấu) · *phỏng vấn công sở/đời sống/drama nhẹ* | `[1]` Tự trào tỉnh bơ (Deadpan) |
+| **Thứ 6** | `[5]` Interview Stamp (Phỏng vấn Đóng dấu) · *phỏng vấn công sở/đời sống/drama nhẹ* | `[1]` Deadpan — Áo nói hộ lòng (Silent Reaction) · *Công sở / hội bạn / đời thường* |
 | **Thứ 7** | `[6]` Flex ngược / Bóc giá (Reverse Flex) | `[2]` Hiểu lầm trớ trêu (Misunderstanding) |
 | **Chủ Nhật** | `[7]` Lời thề gặp cám dỗ (Instant Betrayal) | `[3]` Kỳ vọng vs. Thực tế (Expectation vs. Reality) |
 
    *Định nghĩa 7 trường phái:*
-   - **`[1]` Tự trào tỉnh bơ (Deadpan):** Mặt tỉnh bơ nói câu cà khịa chính mình (lười, hết tiền, deadline), không la hét — cười vì quá thật.
+   - **`[1]` Deadpan — "Áo nói hộ lòng" (Silent Reaction):** Nhân vật đối diện nói dồn dập/càm ràm/giao thêm việc gây áp lực → người mặc áo **IM LẶNG TUYỆT ĐỐI 100%** (không thoại, không mấp máy môi), giữ mặt *deadpan* vô hồn, chậm rãi đưa cả 2 ngón trỏ chỉ thẳng vào câu chữ in trên ngực áo làm câu chốt hạ (Thứ 2 V1 & Thứ 6 V2 — xem quy chuẩn chi tiết ở mục 3 bên dưới).
    - **`[2]` Hiểu lầm trớ trêu (Misunderstanding):** Câu mở đầu lấp lửng tưởng tỏ tình/khen mình/tặng quà, giây cuối giơ áo hoặc ốp mới vỡ lẽ nói chuyện khác; ưu tiên mô-típ **"Hiểu đúng nghĩa đen"** (Thứ 3 V1 Couple Day & Thứ 7 V2 Gu Nam — xem quy chuẩn chi tiết ở mục 3 bên dưới).
    - **`[3]` Kỳ vọng vs. Thực tế (Expectation vs. Reality):** 3 giây đầu diễn sâu cực sang/chữa lành/ngầu đúng vibe áo → giây thứ 6 bị 1 chi tiết đời thường cực phèn phá vỡ.
    - **`[4]` Lý sự cùn / Lật kèo vô lý (Absurd Logic):** Dùng lập luận "nghe sai sai mà lại hợp lý" theo hình áo để biện minh chuyện chốt đơn/cá cược làm đối phương cứng họng.
@@ -201,6 +201,16 @@ Chuẩn dấu triện đỏ (chủ shop chốt 22/12/2026, thay mọi kiểu cũ
    - Luôn ghi rõ **`[Tên nhân vật] + [Sắc thái giọng nói & biểu cảm]`** ngay trước từng câu thoại đặt trong ngoặc kép (ví dụ: `deadpan`, `teasingly`, `warmly laughing`, `panicked`) để giọng đọc có cảm xúc tự nhiên, không đều đều.
    - Luôn chỉ định rõ **âm thanh nền đời thực nhẹ nhàng** (tiếng quán cà phê xa, tiếng phố tối êm, không gian phòng yên tĩnh) và nêu rõ **KHÔNG chèn tiếng cười giả (`no laugh track`)** hay nhạc nền át thoại.
    - **Bắt buộc chờ Hoa chốt cả 2 ảnh 2K và 2 kịch bản** rồi mới tiến hành dựng **Video 1 (Gu Nữ)** → Hoa nhắn **"Tiếp"** mới dựng **Video 2 (Gu Nam)**.
+   - **Quy chuẩn thực thi cho `[1] Deadpan` — "Áo nói hộ lòng" (Silent Reaction — Thứ 2 · V1 Gu Nữ & Thứ 6 · V2 Gu Nam):**
+     - **Khung hình & thời lượng:** 10 giây, full-screen `9:16` (**không viền đen, không khung `4:5` bo góc**), **1 bối cảnh duy nhất (single-scene)**.
+     - **Slot cố định (14 video/tuần):** **Thứ 2 · V1 (Gu Nữ)** — Drama nhẹ công sở / áp lực deadline / đời thường; **Thứ 6 · V2 (Gu Nam)** — Công sở / hội bạn / đời thường.
+     - **Cơ chế cốt lõi (phân biệt hoàn toàn với `[2]` và `[6]`):** Nhân vật đối diện (đồng nghiệp, sếp, bạn bè hoặc người yêu) nói dồn dập, càm ràm, giao thêm việc hoặc hỏi câu gây áp lực với nhịp nói nhanh và cảm xúc căng thẳng → nhân vật chính (người mặc áo) **IM LẶNG TUYỆT ĐỐI 100%** từ đầu đến cuối video (**không thoại, không mấp máy môi**), giữ gương mặt *deadpan* vô hồn/mắt chớp chậm → **điểm nổ (punchline):** không trả lời bằng miệng mà chậm rãi đưa cả **2 ngón trỏ chỉ thẳng vào câu chữ in trên ngực áo** (chữ trên áo chính là câu trả lời chốt hạ).
+     - **Nhịp kịch bản 10 giây chuẩn Veo:**
+       - `0–5s`: Nhân vật đối diện nói dồn dập (câu thoại ngắn gọn dứt ở giây thứ 5, mọi con số bắt buộc viết bằng chữ tiếng Việt). Người mặc áo giữ nguyên tư thế, mặt lạnh, chớp mắt chậm 1 cái.
+       - `5–7s`: Ngắt nhịp im lặng căng thẳng (*tense beat* + sound cue *record-scratch* hoặc *heavy low bass thud*). Người mặc áo vẫn giữ im lặng, từ từ nâng 2 tay dùng 2 ngón trỏ chỉ thẳng vào dòng chữ trên ngực áo.
+       - `7–10s`: Camera đẩy nhẹ (*slow push-in*) vào ngực áo và gương mặt *deadpan*; nhân vật đối diện khựng lại, mở to mắt đứng hình trong im lặng (**cấm *laugh track*, cấm phụ đề AI trôi nổi, cấm hành động đánh/tát**).
+     - **Quy trình ảnh 2 bước (đồng bộ với `[2]`, `[4]`, `[5]`, `[6]`):** Bước 1 xuất file in DTF chuẩn `3:4` nền `#FFFFFF` 2K cho catalog/Muse → Bước 2 dùng chính file DTF đó làm reference để dựng **Starting Frame `9:16` full-screen** (nhân vật mặc áo đứng/ngồi chính diện hoặc góc 3/4, chữ in trên ngực sắc nét, tuyệt đối không bị tay, tóc hay đạo cụ che khuất) rồi đưa vào Veo.
+     - **Ví dụ chuẩn đã test thành công:** Áo `"ĐẦU EM HẾT RAM RỒI"` (công sở — đồng nghiệp dồn thêm việc, người mặc áo im lặng hoàn toàn và giơ 2 ngón trỏ chỉ thẳng vào ngực áo).
    - **Quy chuẩn thực thi cho mô-típ ưu tiên "Hiểu đúng nghĩa đen" — slot `[2] Misunderstanding` (Thứ 3 · V1 Couple Day & Thứ 7 · V2 Gu Nam, 10s full-screen `9:16`):**
      - **Nguyên tắc chống xung đột & an toàn:** Chỉ quay **1 cảnh liên tục 10 giây** tại bàn làm việc / bàn ăn / quán cà phê (**KHÔNG** chuyển bối cảnh thứ 2, **KHÔNG** dùng tình huống liên quan trẻ em hay hành động bạo lực). Với **Thứ 3 · V1**, vẫn giữ nguyên chuẩn **Couple Day** (*Editorial B&W + ZOZOTOWN Framed Box*, tách đôi nửa Nữ nhìn sang phải / nửa Nam nhìn sang trái).
      - **Quy trình ảnh 2 bước:** Turn 1 tạo file in DTF `2K 3:4 #FFFFFF` → Turn 2/3 dùng làm ảnh tham chiếu tạo **Starting Frame full màn hình `9:16`** (2 nhân vật + tối đa 1 đạo cụ đơn giản như tờ giấy trắng A4, áo in rõ nét) rồi đưa vào Veo.
