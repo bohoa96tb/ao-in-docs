@@ -147,15 +147,51 @@ Chuẩn dấu triện đỏ (chủ shop chốt 22/12/2026, thay mọi kiểu cũ
 
    **4.2 Nhánh 2A — Quy trình chốt mẫu & dựng 2 video/ngày (Gemini Creative Studio / kịch bản 2 nhân vật):**
    - **Bước 1 — Chốt mẫu trước khi dựng video (BẮT BUỘC):** đọc `SKILL.md`, `DESIGN-LOG.md`, `used_ideas.md` từ `bohoa96tb/ao-in-docs` lấy chủ đề đúng thứ và chống trùng → **bắt buộc kéo xem ảnh thực tế từ 3 nguồn chính (`Shopee VN`, `1688`, `ZOZOTOWN`) trước khi thiết kế (không vẽ chay từ chữ)** → tạo **2 ảnh thiết kế DTF độ phân giải 2K (`3:4`, `1752×2336 px`)**, nền trắng lì phẳng tuyệt đối `#FFFFFF`, chừa lề rộng sạch 4 góc (không khung, không bóng đổ, không ghép phôi) để tách nền 4-way Flood-Fill RGBA sạch tuyệt đối; **phông chữ BẮT BUỘC có tính nghệ thuật và đồng chất với nét vẽ** (cấm dùng chữ không chân thẳng đơ kiểu đánh máy; QA 100% dấu tiếng Việt, Kanji, Katakana, tiếng Anh) theo **công thức 2 tệp khách đối lập & Bảng 7 ngày** (mục 2A) + đề xuất **2 kịch bản hài 10 giây** (**tối đa 3 câu thoại tiếng Việt ngắn gọn ~3.2s/câu** + cú chốt hình ảnh; 2 video trong ngày dùng **2 bối cảnh và 2 kiểu hài hoàn toàn khác nhau**) → **luôn dừng chờ Hoa chốt 2 ảnh DTF 2K & 2 kịch bản trước khi dựng video**.
-   - **Bước 2 & 3 (chỉ chạy sau khi Hoa chốt):** dựng lần lượt **Video 1 + 5 caption**, rồi **Video 2 + 5 caption + 2 nhắc lịch Google Tasks (13:30 JST & 21:30 JST) + lệnh bàn giao Muse**.
+   - **Bước 2 & 3 (chỉ chạy sau khi Hoa chốt):** bắt buộc chờ Hoa chốt cả 2 ảnh 2K và 2 kịch bản rồi mới tiến hành dựng **Video 1 (Gu Nữ) + 5 caption** → chờ Hoa nhắn **"Tiếp"** mới dựng **Video 2 (Gu Nam) + 5 caption + 2 nhắc lịch Google Tasks (13:30 JST & 21:30 JST) + lệnh bàn giao Muse**.
    - **Công thức 2 tệp khách đối lập & phân bổ diễn viên cố định cho 2 video/ngày (nét vẽ + phông chữ nghệ thuật theo Bảng 7 ngày — mục 2A):**
      - **Video 1 / Ảnh 1 (13:30 JST / 11:30 VN — Gu Nữ · 2 nhân vật nữ xinh xắn người Việt ~25–26 tuổi):** tối ưu cho **Áo Trắng/Kem & Ốp dẻo trong**, bám đúng nét vẽ + phông chữ nghệ thuật của từng thứ trong Bảng 7 ngày (mục 2A).
      - **Video 2 / Ảnh 2 (21:30 JST / 19:30 VN — Gu Nam / Local Brand · 1 nam điển trai + 1 nữ xinh xắn người Việt ~25–26 tuổi):** tỉ lệ người thật **KHÔNG chibi**, tối ưu cho **Áo Đen/Trắng & In lưng A3**, bám đúng nét vẽ + phông chữ nghệ thuật của từng thứ trong Bảng 7 ngày (mục 2A).
      - **Khóa ngoại hình (khuôn mặt, tóc, dáng) và giọng đọc nhất quán xuyên suốt mọi cảnh**, không đổi người/đổi giọng giữa các cảnh (kịch bản chủ shop chỉ định khác thì theo kịch bản).
-   - **Quy tắc kịch bản 10 giây (tránh lỗi đọc thoại):** phong cách **tiểu phẩm hài đời thường có cú bẻ lái 180 độ**, nhịp nhanh kiểu Oppa Huy IDol; **mỗi video 10 giây chỉ dùng tối đa 3 câu thoại tiếng Việt ngắn gọn (~3.2s/câu)** kết hợp cú chốt hình ảnh (tránh đọc vội/nuốt chữ/lỗi lip-sync); **2 video trong ngày bắt buộc dùng 2 bối cảnh và 2 kiểu hài hoàn toàn khác nhau** (không lặp mô-típ); chỉ kéo dài 16–20 giây nếu chủ shop yêu cầu 2 cú bẻ lái.
+   - **Quy chuẩn Kịch bản & Dựng Video Hài 10 Giây:** tuân thủ tuyệt đối **Mục 5.4 (Quy chuẩn Kịch bản & Dựng Video Hài 10 Giây — Chống trùng lặp & Chống đơ)** ngay bên dưới (chỉ kéo dài 16–20 giây nếu chủ shop yêu cầu riêng 2 cú bẻ lái).
    - Tích hợp sản phẩm tự nhiên xuyên suốt: **1 người mặc áo thun in hình thiết kế ở ngực, người còn lại mặc áo trơn cầm iPhone lắp ốp dẻo trong in cùng hình thiết kế** — người cầm ốp cầm ở viền máy, ngón tay không che hình in (linh hoạt đảo vai mặc áo in / cầm ốp giữa các video). **Không bắt buộc che hình in ở Cảnh 1 hay cởi áo khoác**; hình in trên áo và ốp phải rõ, đúng dấu/chữ trong các frame kiểm tra, mờ/méo thì làm lại cảnh/keyframe.
    - Dùng **lời thoại tiếng Việt tự nhiên + SFX đời thực** đúng nhịp kịch bản, **không nhạc thương mại**; phụ đề **chữ trắng viền đen đặt gọn phía dưới**, không che hình in/mặt nhân vật, không hộp nền đen mờ dày, không chèn giá bán to trên màn hình.
    - Chuẩn kỹ thuật: dọc 9:16, 1080×1920; kiểm thời lượng thật + frame đầu/giữa/cuối trước khi giao. Không đạt/hết hạn mức tạo video thì mới dùng bản tạm dựng từ mockup và ghi rõ là bản tạm, không trình bày như video người thật.
+
+### 5.4. Quy chuẩn Kịch bản & Dựng Video Hài 10 Giây (Chống trùng lặp & Chống đơ)
+
+1. **Lịch 7 trường phái hài xếp lệch pha (14 video/tuần — cùng ngày KHÔNG trùng kiểu hài):**
+
+| Thứ | Video 1 — Gu Nữ (13:30 JST) | Video 2 — Gu Nam (21:30 JST) |
+|---|---|---|
+| **Thứ 2** | `[1]` Tự trào tỉnh bơ (Deadpan) | `[4]` Lý sự cùn / Lật kèo vô lý (Absurd Logic) |
+| **Thứ 3** | `[2]` Hiểu lầm trớ trêu (Misunderstanding) | `[5]` POV / Miệng nói khác nội tâm (POV Contrast) |
+| **Thứ 4** | `[3]` Kỳ vọng vs. Thực tế (Expectation vs. Reality) | `[6]` Flex ngược / Bóc giá (Reverse Flex) |
+| **Thứ 5** | `[4]` Lý sự cùn / Lật kèo vô lý (Absurd Logic) | `[7]` Lời thề gặp cám dỗ (Instant Betrayal) |
+| **Thứ 6** | `[5]` POV / Miệng nói khác nội tâm (POV Contrast) | `[1]` Tự trào tỉnh bơ (Deadpan) |
+| **Thứ 7** | `[6]` Flex ngược / Bóc giá (Reverse Flex) | `[2]` Hiểu lầm trớ trêu (Misunderstanding) |
+| **Chủ Nhật** | `[7]` Lời thề gặp cám dỗ (Instant Betrayal) | `[3]` Kỳ vọng vs. Thực tế (Expectation vs. Reality) |
+
+   *Định nghĩa 7 trường phái:*
+   - **`[1]` Tự trào tỉnh bơ (Deadpan):** Mặt tỉnh bơ nói câu cà khịa chính mình (lười, hết tiền, deadline), không la hét — cười vì quá thật.
+   - **`[2]` Hiểu lầm trớ trêu (Misunderstanding):** Câu mở đầu lấp lửng tưởng tỏ tình/khen mình/tặng quà, giây cuối giơ áo hoặc ốp mới vỡ lẽ nói chuyện khác.
+   - **`[3]` Kỳ vọng vs. Thực tế (Expectation vs. Reality):** 3 giây đầu diễn sâu cực sang/chữa lành/ngầu đúng vibe áo → giây thứ 6 bị 1 chi tiết đời thường cực phèn phá vỡ.
+   - **`[4]` Lý sự cùn / Lật kèo vô lý (Absurd Logic):** Dùng lập luận "nghe sai sai mà lại hợp lý" theo hình áo để biện minh chuyện chốt đơn/cá cược làm đối phương cứng họng.
+   - **`[5]` POV / Miệng nói khác nội tâm (POV Contrast):** Góc máy sát trực diện như người xem đang đối thoại — miệng nói lịch sự nhưng chữ trên áo/ốp tố cáo suy nghĩ thật.
+   - **`[6]` Flex ngược / Bóc giá (Reverse Flex):** Cố khoe áo/gu đắt tiền hoặc tay chơi thứ thiệt → người kia giơ ốp đồng bộ bóc giá thật (169k/59k/189k) hoặc bóc sự thật phũ phàng.
+   - **`[7]` Lời thề gặp cám dỗ (Instant Betrayal):** Mạnh miệng tuyên bố nguyên tắc sống gắn với hình áo → đúng 3 giây sau gặp điểm yếu chí mạng là quay xe 180 độ ngay lập tức.
+
+2. **Quy tắc viết thoại tiếng Việt tự nhiên (tránh giọng quảng cáo & lỗi đọc AI):**
+   - Tối đa **ĐÚNG 3 câu thoại tiếng Việt ngắn gọn** cho 1 video 10 giây (**mỗi câu 8–12 từ, ~2.5–3 giây/câu**); dứt câu thứ 3 **trước giây 8.5** để chừa **1.5 giây cuối** cho cú chốt biểu cảm không lời (đứng hình, trợn mắt, vơ túi chạy, gãi đầu).
+   - Dùng **khẩu ngữ đời thường tự nhiên** của giới trẻ Việt (25–26 tuổi); **CẤM viết văn quảng cáo cứng nhắc** ("sản phẩm chất lượng cao", "hãy mua ngay").
+   - **BẮT BUỘC viết số và đơn vị thành chữ tiếng Việt trọn vẹn** trong kịch bản & prompt dựng video (ví dụ: `"hai triệu"`, `"năm chục"`, `"mười giờ"`, `"tám trăm nghìn"`, `"một trăm tám mươi chín nghìn"` — **CẤM viết tắt** `2tr`, `50k`, `10h`, `800k`, `189k`) để AI phát âm tròn chữ không bị vấp.
+   - **2 video trong cùng 1 ngày** phải dùng **2 bối cảnh, 2 đạo cụ và 2 kiểu hài khác nhau hoàn toàn**; luôn đối chiếu cột `"Kịch bản & Cú chốt video"` trong `used_ideas.md` trước khi viết để không lặp cốt truyện.
+
+3. **Quy chuẩn cấu trúc Prompt dựng Video AI (chống méo hình in & chống đơ diễn xuất):**
+   - Khung hình dọc **9:16**, giữ **ĐÚNG 1 bối cảnh & 1 góc máy liền mạch** (trung cảnh two-shot ngang tầm mắt, rung cầm tay nhẹ tự nhiên) — **KHÔNG ép cắt nhiều bối cảnh trong 10 giây** để tránh méo mặt nhân vật và méo hình in trên áo/ốp.
+   - Luôn có **hành động mở màn (Visual Hook)** trong **0–2 giây đầu** trước khi nói (giơ mặt lưng ốp trong suốt rõ về phía camera, chỉ tay vào hình trên áo, đập bàn nhẹ hoặc xoay người khoe áo).
+   - Luôn ghi rõ **`[Tên nhân vật] + [Sắc thái giọng nói & biểu cảm]`** ngay trước từng câu thoại đặt trong ngoặc kép (ví dụ: `deadpan`, `teasingly`, `warmly laughing`, `panicked`) để giọng đọc có cảm xúc tự nhiên, không đều đều.
+   - Luôn chỉ định rõ **âm thanh nền đời thực nhẹ nhàng** (tiếng quán cà phê xa, tiếng phố tối êm, không gian phòng yên tĩnh) và nêu rõ **KHÔNG chèn tiếng cười giả (`no laugh track`)** hay nhạc nền át thoại.
+   - **Bắt buộc chờ Hoa chốt cả 2 ảnh 2K và 2 kịch bản** rồi mới tiến hành dựng **Video 1 (Gu Nữ)** → Hoa nhắn **"Tiếp"** mới dựng **Video 2 (Gu Nam)**.
 
    **4.3 Nhánh 2B — Chủ shop gửi sẵn file MP4 đã tạo từ Gemini:**
    - **KHÔNG tạo lại video**, không render bản thay thế; giữ nguyên file MP4 chủ shop gửi lên làm bản chính (nếu phải thêm phụ đề thì xuất thêm bản có phụ đề, vẫn giữ bản gốc).
