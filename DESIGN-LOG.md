@@ -1,6 +1,6 @@
 # DESIGN-LOG — Nhật ký mẫu đã làm (chống trùng lặp)
 
-Nguồn sự thật chống trùng của dự án `ao-in-system`. Agent mới đọc file này trước khi chọn ý tưởng; làm mẫu mới xong cập nhật thêm một dòng vào đúng mục, kèm nhóm, từ triện và format video. Đối chiếu thêm metadata catalog trong kho private, `GET https://aoin.hsk30.xyz/api/catalog` và `used_ideas.md` cạnh skill (nhật ký ý tưởng săn mẫu từ ốp điện thoại Trung Quốc theo chu kỳ 7 chủ đề, mục 2A của SKILL.md — bắt buộc đọc trước khi lên ý tưởng, ghi bổ sung sau mỗi ngày 2 mẫu).
+Nguồn sự thật chống trùng của dự án `ao-in-system`. Agent mới đọc file này trước khi chọn ý tưởng; làm mẫu mới xong cập nhật thêm một dòng vào đúng mục, kèm nhóm, từ triện và format video. Đối chiếu thêm `backend/services/catalog.py`, `GET https://aoin.hsk30.xyz/api/catalog` và `used_ideas.md` cạnh skill (nhật ký ý tưởng săn mẫu từ ốp điện thoại Trung Quốc theo chu kỳ 7 chủ đề, mục 2A của SKILL.md — bắt buộc đọc trước khi lên ý tưởng, ghi bổ sung sau mỗi ngày 2 mẫu).
 
 Cập nhật lần cuối: 27/12/2026 (thêm 2 mẫu Thứ 2 28/12 `cu-xinh-dep-thoi`/`no-mercy-lucky-08` theo công thức 2 tệp khách đối lập từ Gemini; catalog 30 mẫu / 10 nhóm).
 
@@ -8,7 +8,7 @@ Cập nhật lần cuối: 27/12/2026 (thêm 2 mẫu Thứ 2 28/12 `cu-xinh-dep-
 
 - Repo `master`: **30 mẫu**, 10 nhóm (mới nhất: `#29 cu-xinh-dep-thoi`, `#30 no-mercy-lucky-08`).
 - Live `https://aoin.hsk30.xyz/api/catalog` kiểm 27/12/2026 sau đợt này: **count 30**, đủ 10 nhóm, cả 30 mẫu `available: true`, giá áo 169.000đ.
-- Frontend frontend trang shop lấy chip nhóm động từ mẫu `available` trong `/api/catalog` (không hardcode nhóm), nên sau deploy 4 nhóm mới tự hiện và lọc được; test catalog có assert lọc đúng 1 mẫu cho từng nhóm mới.
+- Frontend `web/index.html` lấy chip nhóm động từ mẫu `available` trong `/api/catalog` (không hardcode nhóm), nên sau deploy 4 nhóm mới tự hiện và lọc được; test catalog có assert lọc đúng 1 mẫu cho từng nhóm mới.
 - Nhóm chuẩn chưa có mẫu: **Dark Aesthetic / Tối giản Á Đông**. Nhóm vừa dùng Ngày 12–13 (Ẩm thực, Cyber, Giấc Mơ, 3D Pop) tránh lặp ngay đợt kế tiếp nếu còn lựa chọn.
 - Format video gallery đã dùng (không dùng lại): outfit-change hard-cut, Underground Garage Hip-Hop Dance (Ngày 12); Christmas Car Toe-Tap Fashion, Cafe Selfie with Iced Latte (Ngày 13). Video người thật ~12 giây 720×1280–1080×1920 là mặc định; bản tạm mockup chỉ là dự phòng.
 
@@ -83,7 +83,7 @@ Cập nhật lần cuối: 27/12/2026 (thêm 2 mẫu Thứ 2 28/12 `cu-xinh-dep-
 
 ## Cách cập nhật log
 
-Mỗi đợt mẫu mới thêm: ngày, tiêu đề nguyên văn kèm dấu, nhóm (theo 8 nhóm chuẩn trong SKILL.md), từ triện, format video gallery (hoặc bối cảnh + hiệu ứng nếu bản tạm mockup), slug catalog, trạng thái repo/live (push commit nào, đã deploy máy chủ/kiểm live chưa). Không xóa dòng cũ; mẫu bị loại ghi rõ "đã bỏ" kèm lý do.
+Mỗi đợt mẫu mới thêm: ngày, tiêu đề nguyên văn kèm dấu, nhóm (theo 8 nhóm chuẩn trong SKILL.md), từ triện, format video gallery (hoặc bối cảnh + hiệu ứng nếu bản tạm mockup), slug catalog, trạng thái repo/live (push commit nào, đã deploy/kiểm live chưa). Không xóa dòng cũ; mẫu bị loại ghi rõ "đã bỏ" kèm lý do.
 
 ## Ngày 14 — 26/12/2026 (làm 23/12, quy trình săn ốp Thứ 4 韩系治愈手机壳)
 - HÔM NAY CHẬM MỘT CHÚT (cũng không sao) — thỏ tai cụp ôm trà sữa trên mây hồng, nhóm Chữa lành pastel, slug `hom-nay-cham-mot-chut`, áo trắng/kem đẹp nhất. Video format: Window Phone Selfie One-Take (museaigen gallery, thích ứng sáng cửa sổ + nhấp trà sữa).
@@ -98,7 +98,7 @@ Mỗi đợt mẫu mới thêm: ngày, tiêu đề nguyên văn kèm dấu, nhó
 ## Thứ 6 — 25/12/2026 (quy trình săn ốp 复古漫画手机壳, làm trước 24/12)
 - ĐỌC TIẾP ĐI (chương sau hay hơn) — nhân vật kính tròn đọc truyện 3 ô giấy kem/đỏ gạch/xanh mực, nhóm Minh họa Gen Z, slug `doc-tiep-di`, áo trắng đẹp nhất / áo đen đọc rõ. Video Phim ngắn AI 3 cảnh Script-First: văn phòng chiều Thứ 6 gập laptop deadline → cafe lộ áo + ốp truyện tranh.
 - NEXT PANEL, PLEASE / つづく — robot thiếc retro cầm máy ảnh phim bấm nút chuyển cảnh, vàng mù tạt/xanh rêu, nhóm Minh họa Gen Z, slug `next-panel-please`, áo trắng đẹp nhất / áo đen đọc rõ. Video Phim ngắn AI 3 cảnh Script-First: hết pin xã hội bật chế độ máy bay → phố chiều lộ áo + ốp robot.
-- Catalog sau đợt: 22 mẫu / 10 nhóm; đã deploy máy chủ + kiểm live 25/12/2026, cả 2 mẫu `available: true`, mockup phôi áo chụp thật 500px/y=715.
+- Catalog sau đợt: 22 mẫu / 10 nhóm; đã pull VPS + kiểm live 25/12/2026, cả 2 mẫu `available: true`, mockup phôi áo chụp thật 500px/y=715.
 
 ## Thứ 6 — 25/12/2026 đợt 2 (Gemini sáng tạo, Muse kỹ thuật — quy trình Mục 0)
 - TỪ TỪ THÔI (GẤP LÀM GÌ) — vịt cổ điển đeo kính râm hút nước giữa tia sét, retro comic pop-art viền đen đậm, chữ vàng mù tạt, nhóm Minh họa Gen Z, slug `tu-tu-thoi`, áo trắng/kem đẹp nhất, áo đen đảo chữ phụ sang trắng kem.
@@ -119,3 +119,9 @@ Mỗi đợt mẫu mới thêm: ngày, tiêu đề nguyên văn kèm dấu, nhó
 - CỨ XINH ĐẸP THÔI (CHUYỆN KHÁC KỆ ĐI) — Gu Nữ / Boutique Hàn-1688 nơ ruy-băng hồng phấn vẽ tay đính hoa cúc nhỏ nằm giữa vòng chữ Serif cao cấp, nhóm Minh họa Gen Z, slug `cu-xinh-dep-thoi`, cực sang trên áo trắng/kem & ốp dẻo trong (áo đen đảo vòng chữ sang `#F4EEE4`), print 2858×2880px RGBA.
 - NO MERCY (東京 // LUCKY 08) — Gu Nam / In lưng streetwear ZOZOTOWN bi số 8 mực manga halftone bốc lửa đỏ cùng hai viên xúc xắc, chữ cọ đường phố NO MERCY, chữ dọc 東京 và dòng TOKYO // LUCKY 08, nhóm Minh họa Gen Z, slug `no-mercy-lucky-08`, cực cháy trên áo trắng/đen & in lưng A3 (áo đen đảo chữ NO MERCY, 東京 & TOKYO // LUCKY 08 sang `#F4EEE4`), print 2505×2880px RGBA.
 - Catalog sau đợt: 30 mẫu / 10 nhóm; mockup phôi áo chụp thật 500px/y=715.
+
+
+## Thứ 2 — 28/12/2026 đợt 2 (Công thức 2 tệp khách đối lập — quy trình Mục 0)
+- ĐANG LẮNG NGHE (nhưng không tiếp thu) — Gu Nữ / Warm Flat-Color Cute Illustration: bé Hamster trùm chăn sọc cầm cốc trà nóng và điện thoại, chữ vòm nhiều màu ĐANG LẮNG NGHE + dòng viết tay nghiêng `(nhưng không tiếp thu)`, nhóm Mèo & minh họa, slug `dang-lang-nghe`, cực xinh trên áo trắng/kem & ốp dẻo trong (áo đen đảo riêng dòng chữ phụ sang `#F4EEE4`), print 2681×2952px RGBA (DPI A4 ~253, A3 ~178).
+- BUILT DIFFERENT (ALPHA // 09) — Gu Nam / Bold Linocut / Woodcut Centerpiece Streetwear Graphic: đầu Sói mắt đỏ tả thực giữa khung kim cương tia sáng vàng cổ điển, chữ vòm Varsity `BUILT DIFFERENT` + dòng `ALPHA // 09`, nhóm Dark Aesthetic / Tối giản Á Đông, slug `built-different-alpha-09`, đẹp đều áo trắng & áo đen / in lưng A3 cực nét (áo đen đảo chữ `BUILT DIFFERENT` & `ALPHA // 09` sang `#F4EEE4`), print 2367×2952px RGBA (DPI A4 ~253, A3 ~178).
+- Catalog sau đợt: 32 mẫu / 11 nhóm; mockup phôi áo chụp thật 500px/y=715.
