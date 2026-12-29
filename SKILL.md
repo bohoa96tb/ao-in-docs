@@ -168,6 +168,16 @@ Chuẩn dấu triện đỏ (chủ shop chốt 22/12/2026, thay mọi kiểu cũ
 
 ### 5.4. Quy chuẩn Kịch bản & Dựng Video Hài 10 Giây (Chống trùng lặp & Chống đơ)
 
+#### Cổng Kiểm Duyệt Kịch Bản 10K+ Views (Bắt buộc trước khi trình chủ shop duyệt)
+- **Nguyên tắc cốt lõi:** Mục tiêu mỗi video là vượt trần **10.000+ views** (tháo gỡ 2 nút thắt thực tế: tỷ lệ ở lại xem `Stayed to Watch` và tỷ lệ bình luận từ người lạ). Không giới hạn cứng thời lượng 10s hay 20s — ưu tiên tối đa cảm xúc nhân vật, nhịp hài tự nhiên và thoại tuần tự từng người rõ chữ.
+- **Vòng Phản Biện Bắt Buộc (Self-Critique / Subagent Critic):** Ngay sau khi nháp xong kịch bản (nhưng **TRƯỚC KHI** gửi cho chủ shop duyệt), agent bắt buộc tự đóng vai **Ban Kiểm Duyệt Khó Tính / Khán Giả Lạ** (hoặc giao 1 tác nhân/subagent phản biện độc lập nếu môi trường hỗ trợ) chấm điểm thẳng thắn kịch bản theo **5 tiêu chí bắt buộc**:
+  1. **Chặn lướt `0.0–1.5s` (Stayed to Watch >= 60%):** Giây `0:00` đã mở màn trực diện vào mâu thuẫn, câu hỏi gây sốc hoặc hành động ngắt cuộn chưa? (**Cấm** mở màn ngồi yên tâm sự, rào đón chậm rãi, hay giới thiệu sản phẩm.)
+  2. **Độ bất ngờ & Logic thật:** Cú bẻ lái / twist có thật sự bất ngờ, duyên và có logic chặt chẽ không? (Loại ngay kịch bản dễ đoán 100%, cười nhạt hoặc lập luận gượng ép.)
+  3. **Động cơ kéo bình luận người lạ (Comment Velocity):** Trong chính lời thoại (và bình luận ghim) có cài mâu thuẫn chia 2 phe rõ rệt, câu đố xoắn não hoặc tình huống khiến người lạ **buộc phải muốn nhảy vào comment chọn phe/tranh luận** không?
+  4. **Tích hợp sản phẩm 100% tự nhiên (0% sặc mùi bán hàng):** Áo in và ốp dẻo trong đồng bộ có hiện rõ sắc nét một cách đời thường (ưu tiên kiểu phóng viên cầm iPhone lắp ốp quay mặt lưng về camera làm micro hoặc đặt điện thoại tự nhiên trên bàn) mà **không cần diễn viên cố giơ khoe hay nhắc bán hàng lộ liễu** không? (Cấm tiêu đề bán hàng lộ liễu và các từ mở đầu yếu như "Bí kíp...", "Bí quyết...".)
+  5. **Nhịp thoại & Diễn xuất Veo:** Thoại đã chia lượt tuần tự từng người (không chồng tiếng), đủ thoáng để Veo đọc tròn vành rõ chữ không thiếu/lặp từ, đồng thời có tương phản biểu cảm 2 cực + điểm nhấn âm thanh (*record-scratch / bass thud / sting*) rõ ràng chưa?
+- **Vòng lặp viết lại bắt buộc (Rewrite Loop):** Nếu **BẤT KỲ** tiêu chí nào trong 5 tiêu chí trên chưa đạt mức thuyết phục (>= 8/10), **tuyệt đối KHÔNG gửi bản nháp đó cho chủ shop**; bắt buộc tự loại bỏ, đổi góc tiếp cận/công thức mạnh hơn và viết lại cho đến khi vượt qua trọn vẹn cả 5 tiêu chí. Khi trình bản cuối cho chủ shop duyệt, kèm 1 dòng ngắn ghi rõ: điểm chặn lướt `0–1.5s` và lý do kịch bản này sẽ kéo được bình luận người lạ.
+
 1. **Lịch 7 trường phái hài xếp lệch pha (14 video/tuần — cùng ngày KHÔNG trùng kiểu hài):**
 
 | Thứ | Video 1 — Gu Nữ (13:30 JST) | Video 2 — Gu Nam (21:30 JST) |
