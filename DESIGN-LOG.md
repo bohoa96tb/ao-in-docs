@@ -1,14 +1,14 @@
 # DESIGN-LOG — Nhật ký mẫu đã làm (chống trùng lặp)
 
-Nguồn sự thật chống trùng của dự án `ao-in-system`. Agent mới đọc file này trước khi chọn ý tưởng; làm mẫu mới xong cập nhật thêm một dòng vào đúng mục, kèm nhóm, từ triện và format video. Đối chiếu thêm `backend/services/catalog.py`, `GET https://aoin.hsk30.xyz/api/catalog` và `used_ideas.md` cạnh skill (nhật ký ý tưởng săn mẫu từ ốp điện thoại Trung Quốc theo chu kỳ 7 chủ đề, mục 2A của SKILL.md — bắt buộc đọc trước khi lên ý tưởng, ghi bổ sung sau mỗi ngày 2 mẫu).
+Nguồn sự thật chống trùng của dự án `ao-in-system`. Agent mới đọc file này trước khi chọn ý tưởng; làm mẫu mới xong cập nhật thêm một dòng vào đúng mục, kèm nhóm, từ triện và format video. Đối chiếu thêm metadata catalog trong kho private, `GET https://aoin.hsk30.xyz/api/catalog` và `used_ideas.md` cạnh skill (nhật ký ý tưởng săn mẫu từ ốp điện thoại Trung Quốc theo chu kỳ 7 chủ đề, mục 2A của SKILL.md — bắt buộc đọc trước khi lên ý tưởng, ghi bổ sung sau mỗi ngày 2 mẫu).
 
-Cập nhật lần cuối: 27/12/2026 (thêm 2 mẫu Thứ 2 28/12 `cu-xinh-dep-thoi`/`no-mercy-lucky-08` theo công thức 2 tệp khách đối lập từ Gemini; catalog 30 mẫu / 10 nhóm).
+Cập nhật lần cuối: 01/01/2027 (thêm 2 mẫu `#39 khai-xuan-2027` & `#40 first-dawn-2027`; catalog 40 mẫu / 11 nhóm).
 
-## Trạng thái catalog/website (kiểm 27/12/2026)
+## Trạng thái catalog/website (kiểm 01/01/2027)
 
-- Repo `master`: **30 mẫu**, 10 nhóm (mới nhất: `#29 cu-xinh-dep-thoi`, `#30 no-mercy-lucky-08`).
-- Live `https://aoin.hsk30.xyz/api/catalog` kiểm 27/12/2026 sau đợt này: **count 30**, đủ 10 nhóm, cả 30 mẫu `available: true`, giá áo 169.000đ.
-- Frontend `web/index.html` lấy chip nhóm động từ mẫu `available` trong `/api/catalog` (không hardcode nhóm), nên sau deploy 4 nhóm mới tự hiện và lọc được; test catalog có assert lọc đúng 1 mẫu cho từng nhóm mới.
+- Repo `master`: **40 mẫu**, 11 nhóm (mới nhất: `#39 khai-xuan-2027`, `#40 first-dawn-2027`).
+- Live `https://aoin.hsk30.xyz/api/catalog` kiểm 01/01/2027 sau đợt này: **count 40**, đủ 11 nhóm, cả 40 mẫu `available: true`, giá áo 169.000đ.
+- Frontend frontend trang shop lấy chip nhóm động từ mẫu `available` trong `/api/catalog` (không hardcode nhóm), nên sau deploy 4 nhóm mới tự hiện và lọc được; test catalog có assert lọc đúng 1 mẫu cho từng nhóm mới.
 - Nhóm chuẩn chưa có mẫu: **Dark Aesthetic / Tối giản Á Đông**. Nhóm vừa dùng Ngày 12–13 (Ẩm thực, Cyber, Giấc Mơ, 3D Pop) tránh lặp ngay đợt kế tiếp nếu còn lựa chọn.
 - Format video gallery đã dùng (không dùng lại): outfit-change hard-cut, Underground Garage Hip-Hop Dance (Ngày 12); Christmas Car Toe-Tap Fashion, Cafe Selfie with Iced Latte (Ngày 13). Video người thật ~12 giây 720×1280–1080×1920 là mặc định; bản tạm mockup chỉ là dự phòng.
 
@@ -46,7 +46,7 @@ Cập nhật lần cuối: 27/12/2026 (thêm 2 mẫu Thứ 2 28/12 `cu-xinh-dep-
 - **Mèo thần tài — LÌ XÌ ĐI**, triện TẾT — mèo thần tài khăn đỏ ôm bao lì xì, hoa đào; nhóm live: Tết 2027.
 - Áo mèo tàu điện (video nhân vật, in trước + in lưng, giao 19/12) — chủ đề mèo đi tàu đã dùng.
 
-## Catalog (30 mẫu repo/live sau đợt Thứ 2 28/12)
+## Catalog (40 mẫu repo/live sau đợt Tết Dương lịch 01/01/2027)
 
 | Slug | Tiêu đề | Nhóm | Ngày |
 |---|---|---|---|
@@ -80,10 +80,12 @@ Cập nhật lần cuối: 27/12/2026 (thêm 2 mẫu Thứ 2 28/12 `cu-xinh-dep-
 | byakko-fearless | FEARLESS (白虎 · TOKYO) | Minh họa Gen Z | 2026-12-27 |
 | cu-xinh-dep-thoi | CỨ XINH ĐẸP THÔI (CHUYỆN KHÁC KỆ ĐI) | Minh họa Gen Z | 2026-12-28 |
 | no-mercy-lucky-08 | NO MERCY (東京 // LUCKY 08) | Minh họa Gen Z | 2026-12-28 |
+| khai-xuan-2027 | KHAI XUÂN 2027 (nhận tiền, không nhận việc) | Tết 2027 | 2027-02-06 |
+| first-dawn-2027 | FIRST DAWN 2027 · NEW CHAPTER | Dark Aesthetic / Tối giản Á Đông | 2027-01-01 |
 
 ## Cách cập nhật log
 
-Mỗi đợt mẫu mới thêm: ngày, tiêu đề nguyên văn kèm dấu, nhóm (theo 8 nhóm chuẩn trong SKILL.md), từ triện, format video gallery (hoặc bối cảnh + hiệu ứng nếu bản tạm mockup), slug catalog, trạng thái repo/live (push commit nào, đã deploy/kiểm live chưa). Không xóa dòng cũ; mẫu bị loại ghi rõ "đã bỏ" kèm lý do.
+Mỗi đợt mẫu mới thêm: ngày, tiêu đề nguyên văn kèm dấu, nhóm (theo 8 nhóm chuẩn trong SKILL.md), từ triện, format video gallery (hoặc bối cảnh + hiệu ứng nếu bản tạm mockup), slug catalog, trạng thái repo/live (push commit nào, đã deploy máy chủ/kiểm live chưa). Không xóa dòng cũ; mẫu bị loại ghi rõ "đã bỏ" kèm lý do.
 
 ## Ngày 14 — 26/12/2026 (làm 23/12, quy trình săn ốp Thứ 4 韩系治愈手机壳)
 - HÔM NAY CHẬM MỘT CHÚT (cũng không sao) — thỏ tai cụp ôm trà sữa trên mây hồng, nhóm Chữa lành pastel, slug `hom-nay-cham-mot-chut`, áo trắng/kem đẹp nhất. Video format: Window Phone Selfie One-Take (museaigen gallery, thích ứng sáng cửa sổ + nhấp trà sữa).
@@ -98,7 +100,7 @@ Mỗi đợt mẫu mới thêm: ngày, tiêu đề nguyên văn kèm dấu, nhó
 ## Thứ 6 — 25/12/2026 (quy trình săn ốp 复古漫画手机壳, làm trước 24/12)
 - ĐỌC TIẾP ĐI (chương sau hay hơn) — nhân vật kính tròn đọc truyện 3 ô giấy kem/đỏ gạch/xanh mực, nhóm Minh họa Gen Z, slug `doc-tiep-di`, áo trắng đẹp nhất / áo đen đọc rõ. Video Phim ngắn AI 3 cảnh Script-First: văn phòng chiều Thứ 6 gập laptop deadline → cafe lộ áo + ốp truyện tranh.
 - NEXT PANEL, PLEASE / つづく — robot thiếc retro cầm máy ảnh phim bấm nút chuyển cảnh, vàng mù tạt/xanh rêu, nhóm Minh họa Gen Z, slug `next-panel-please`, áo trắng đẹp nhất / áo đen đọc rõ. Video Phim ngắn AI 3 cảnh Script-First: hết pin xã hội bật chế độ máy bay → phố chiều lộ áo + ốp robot.
-- Catalog sau đợt: 22 mẫu / 10 nhóm; đã pull VPS + kiểm live 25/12/2026, cả 2 mẫu `available: true`, mockup phôi áo chụp thật 500px/y=715.
+- Catalog sau đợt: 22 mẫu / 10 nhóm; đã deploy máy chủ + kiểm live 25/12/2026, cả 2 mẫu `available: true`, mockup phôi áo chụp thật 500px/y=715.
 
 ## Thứ 6 — 25/12/2026 đợt 2 (Gemini sáng tạo, Muse kỹ thuật — quy trình Mục 0)
 - TỪ TỪ THÔI (GẤP LÀM GÌ) — vịt cổ điển đeo kính râm hút nước giữa tia sét, retro comic pop-art viền đen đậm, chữ vàng mù tạt, nhóm Minh họa Gen Z, slug `tu-tu-thoi`, áo trắng/kem đẹp nhất, áo đen đảo chữ phụ sang trắng kem.
@@ -143,3 +145,8 @@ Mỗi đợt mẫu mới thêm: ngày, tiêu đề nguyên văn kèm dấu, nhó
 - TIÊU TIỀN CÓ LÝ DO (lý do là thích) — Gu Nữ / Sweet-Cool Y2K `甜酷风`: tai nghe chrome bạc, trái tim đa giác hồng neon–đen có cánh bạc, kính sao hồng và chữ bong bóng chrome Y2K `TIÊU TIỀN CÓ LÝ DO (lý do là thích)`, nhóm Cyber / 3D Chrome, slug `tieu-tien-co-ly-do`, đẹp nhất trên áo trắng/kem & ốp dẻo trong (áo đen đảo riêng chữ phụ `(lý do là thích)` sang `#F4EEE4`, giữ nguyên chữ chính chrome & sao hồng), print 2952×2880px RGBA (DPI A4 ~253, A3 ~178).
 - OVERDRIVE · NEO-TOKYO // 27 — Gu Nam / Cyberpunk Techwear `赛博机能`: mũ bảo hiểm moto chiến thuật đen nhám phản chiếu kính HUD đỏ–xanh điện kèm nét kỹ thuật & halftone sắc nét, chữ kỹ thuật `OVERDRIVE / NEO-TOKYO // 27 · NO BRAKES`, nhóm Cyber / 3D Chrome, slug `overdrive-neo-tokyo`, đẹp đều áo đen (in lưng A3 cực nét, đảo chữ & nét kỹ thuật đen sang `#F4EEE4`, giữ nguyên mũ đen nhám & HUD đỏ–xanh), áo trắng & ốp dẻo trong, print 2377×2952px RGBA (DPI A4 ~253, A3 ~178).
 - Catalog sau đợt: 38 mẫu / 11 nhóm; mockup phôi áo chụp thật 500px/y=715.
+
+## Tết Dương lịch — 01/01/2027 (thêm #39 khai-xuan-2027 & #40 first-dawn-2027 — quy trình Mục 0)
+- KHAI XUÂN 2027 (nhận tiền, không nhận việc) — Gu Nữ / Retro Comic Pop-Art 1688 (để dành đăng đúng Mùng 1 Tết Âm 06/02/2027): gấu trúc đỏ mặc áo varsity đỏ-vàng có số 27, đeo kính sao vàng bắn pháo giấy tung bao lì xì đỏ, chữ vòm comic `KHAI XUÂN 2027` và dải ruy-băng `(nhận tiền, không nhận việc)`, nhóm `Tết 2027`, slug `khai-xuan-2027`, đẹp nhất trên áo trắng/kem & ốp dẻo trong (bản áo đen giữ nguyên dải ribbon kem nổi rõ), print 2354×2880px RGBA.
+- FIRST DAWN 2027 · NEW CHAPTER — Gu Nam / Vintage 80s–90s Japanese Magazine Poster (Thứ 6 Tết Dương lịch 01/01/2027): xe thể thao cổ JDM đỗ trên đèo ven biển ngắm Mặt Trời Đỏ Bình Minh đầu năm 2027 sau Núi Phú Sĩ, Kanji dọc `初日の出` và chữ khối Retro 90s `FIRST DAWN 2027 / TOKYO // 01.01.2027 · NEW CHAPTER`, nhóm `Dark Aesthetic / Tối giản Á Đông`, slug `first-dawn-2027`, đẹp đều trên áo đen (in lưng A3 cực sang, đảo chữ & nét tối sang `#F4EEE4`, giữ nguyên mặt trời đỏ), áo trắng & ốp dẻo trong, print 2449×2880px RGBA.
+- Catalog sau đợt: 40 mẫu / 11 nhóm; mockup phôi áo chụp thật 500px/y=715.
