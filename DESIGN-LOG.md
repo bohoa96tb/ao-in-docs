@@ -2,12 +2,12 @@
 
 Nguồn sự thật chống trùng của dự án `ao-in-system`. Agent mới đọc file này trước khi chọn ý tưởng; làm mẫu mới xong cập nhật thêm một dòng vào đúng mục, kèm nhóm, từ triện và format video. Đối chiếu thêm metadata catalog trong kho private, `GET https://aoin.hsk30.xyz/api/catalog` và `used_ideas.md` cạnh skill (nhật ký ý tưởng săn mẫu từ ốp điện thoại Trung Quốc theo chu kỳ 7 chủ đề, mục 2A của SKILL.md — bắt buộc đọc trước khi lên ý tưởng, ghi bổ sung sau mỗi ngày 2 mẫu).
 
-Cập nhật lần cuối: 01/01/2027 (thêm 2 mẫu `#39 khai-xuan-2027` & `#40 first-dawn-2027`; catalog 40 mẫu / 11 nhóm).
+Cập nhật lần cuối: 01/01/2027 (thêm 2 mẫu Thứ 7 02/01 `#41 khong-ban-lam` & `#42 thunder-god-raijin`; catalog 42 mẫu / 11 nhóm).
 
 ## Trạng thái catalog/website (kiểm 01/01/2027)
 
-- Repo `master`: **40 mẫu**, 11 nhóm (mới nhất: `#39 khai-xuan-2027`, `#40 first-dawn-2027`).
-- Live `https://aoin.hsk30.xyz/api/catalog` kiểm 01/01/2027 sau đợt này: **count 40**, đủ 11 nhóm, cả 40 mẫu `available: true`, giá áo 169.000đ.
+- Repo `master`: **42 mẫu**, 11 nhóm (mới nhất: `#41 khong-ban-lam`, `#42 thunder-god-raijin`).
+- Live `https://aoin.hsk30.xyz/api/catalog` kiểm 01/01/2027 sau đợt này: **count 42**, đủ 11 nhóm, cả 42 mẫu `available: true`, giá áo 169.000đ.
 - Frontend frontend trang shop lấy chip nhóm động từ mẫu `available` trong `/api/catalog` (không hardcode nhóm), nên sau deploy 4 nhóm mới tự hiện và lọc được; test catalog có assert lọc đúng 1 mẫu cho từng nhóm mới.
 - Nhóm chuẩn chưa có mẫu: **Dark Aesthetic / Tối giản Á Đông**. Nhóm vừa dùng Ngày 12–13 (Ẩm thực, Cyber, Giấc Mơ, 3D Pop) tránh lặp ngay đợt kế tiếp nếu còn lựa chọn.
 - Format video gallery đã dùng (không dùng lại): outfit-change hard-cut, Underground Garage Hip-Hop Dance (Ngày 12); Christmas Car Toe-Tap Fashion, Cafe Selfie with Iced Latte (Ngày 13). Video người thật ~12 giây 720×1280–1080×1920 là mặc định; bản tạm mockup chỉ là dự phòng.
@@ -46,7 +46,7 @@ Cập nhật lần cuối: 01/01/2027 (thêm 2 mẫu `#39 khai-xuan-2027` & `#40
 - **Mèo thần tài — LÌ XÌ ĐI**, triện TẾT — mèo thần tài khăn đỏ ôm bao lì xì, hoa đào; nhóm live: Tết 2027.
 - Áo mèo tàu điện (video nhân vật, in trước + in lưng, giao 19/12) — chủ đề mèo đi tàu đã dùng.
 
-## Catalog (40 mẫu repo/live sau đợt Tết Dương lịch 01/01/2027)
+## Catalog (42 mẫu repo/live sau đợt Thứ 7 02/01/2027)
 
 | Slug | Tiêu đề | Nhóm | Ngày |
 |---|---|---|---|
@@ -82,6 +82,8 @@ Cập nhật lần cuối: 01/01/2027 (thêm 2 mẫu `#39 khai-xuan-2027` & `#40
 | no-mercy-lucky-08 | NO MERCY (東京 // LUCKY 08) | Minh họa Gen Z | 2026-12-28 |
 | khai-xuan-2027 | KHAI XUÂN 2027 (nhận tiền, không nhận việc) | Tết 2027 | 2027-02-06 |
 | first-dawn-2027 | FIRST DAWN 2027 · NEW CHAPTER | Dark Aesthetic / Tối giản Á Đông | 2027-01-01 |
+| khong-ban-lam | KHÔNG BẬN LẮM (chỉ là lười rep) | Cyber / 3D Chrome | 2027-01-02 |
+| thunder-god-raijin | THUNDER GOD · RAIJIN 雷神 | Dark Aesthetic / Tối giản Á Đông | 2027-01-02 |
 
 ## Cách cập nhật log
 
@@ -150,3 +152,8 @@ Mỗi đợt mẫu mới thêm: ngày, tiêu đề nguyên văn kèm dấu, nhó
 - KHAI XUÂN 2027 (nhận tiền, không nhận việc) — Gu Nữ / Retro Comic Pop-Art 1688 (để dành đăng đúng Mùng 1 Tết Âm 06/02/2027): gấu trúc đỏ mặc áo varsity đỏ-vàng có số 27, đeo kính sao vàng bắn pháo giấy tung bao lì xì đỏ, chữ vòm comic `KHAI XUÂN 2027` và dải ruy-băng `(nhận tiền, không nhận việc)`, nhóm `Tết 2027`, slug `khai-xuan-2027`, đẹp nhất trên áo trắng/kem & ốp dẻo trong (bản áo đen giữ nguyên dải ribbon kem nổi rõ), print 2354×2880px RGBA.
 - FIRST DAWN 2027 · NEW CHAPTER — Gu Nam / Vintage 80s–90s Japanese Magazine Poster (Thứ 6 Tết Dương lịch 01/01/2027): xe thể thao cổ JDM đỗ trên đèo ven biển ngắm Mặt Trời Đỏ Bình Minh đầu năm 2027 sau Núi Phú Sĩ, Kanji dọc `初日の出` và chữ khối Retro 90s `FIRST DAWN 2027 / TOKYO // 01.01.2027 · NEW CHAPTER`, nhóm `Dark Aesthetic / Tối giản Á Đông`, slug `first-dawn-2027`, đẹp đều trên áo đen (in lưng A3 cực sang, đảo chữ & nét tối sang `#F4EEE4`, giữ nguyên mặt trời đỏ), áo trắng & ốp dẻo trong, print 2449×2880px RGBA.
 - Catalog sau đợt: 40 mẫu / 11 nhóm; mockup phôi áo chụp thật 500px/y=715.
+
+## Thứ 7 — 02/01/2027 (sản xuất 01/01 — Công thức 2 tệp khách đối lập — quy trình Mục 0)
+- KHÔNG BẬN LẮM (chỉ là lười rep) — Gu Nữ / Street Doodle Posca sáng màu 1688: cụm doodle rải thoáng gồm máy cassette boombox, tia sét cười, bàn tay peace, ván trượt, hoa cúc và chữ Graffiti nét bút dạ sạch `KHÔNG BẬN LẮM (chỉ là lười rep)`, nhóm `Cyber / 3D Chrome`, slug `khong-ban-lam`, đẹp nhất trên áo trắng/kem & ốp dẻo trong (bản áo đen đảo riêng chữ phụ `(chỉ là lười rep)` sang `#F4EEE4`), print 2880×2730px RGBA.
+- THUNDER GOD · RAIJIN 雷神 — Gu Nam / Tranh khắc gỗ Ukiyo-e Nhật Bản: Thần Sấm Raijin giữa vòng trống taiko, mây bão chàm, sóng lớn và tia sét đỏ-vàng kèm thẻ chữ dọc `雷神`, chữ khối Gothic `THUNDER GOD / RAIJIN · 雷神 // STORMBORN`, nhóm `Dark Aesthetic / Tối giản Á Đông`, slug `thunder-god-raijin`, đẹp đều trên áo đen (in lưng A3 cực nét, đảo chữ & nét tối sang `#F4EEE4`), áo trắng & ốp dẻo trong, print 2059×2880px RGBA.
+- Catalog sau đợt: 42 mẫu / 11 nhóm; mockup phôi áo chụp thật 500px/y=715.
