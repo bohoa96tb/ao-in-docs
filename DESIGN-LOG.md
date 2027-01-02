@@ -2,12 +2,12 @@
 
 Nguồn sự thật chống trùng của dự án `ao-in-system`. Agent mới đọc file này trước khi chọn ý tưởng; làm mẫu mới xong cập nhật thêm một dòng vào đúng mục, kèm nhóm, từ triện và format video. Đối chiếu thêm metadata catalog trong kho private, `GET https://aoin.hsk30.xyz/api/catalog` và `used_ideas.md` cạnh skill (nhật ký ý tưởng săn mẫu từ ốp điện thoại Trung Quốc theo chu kỳ 7 chủ đề, mục 2A của SKILL.md — bắt buộc đọc trước khi lên ý tưởng, ghi bổ sung sau mỗi ngày 2 mẫu).
 
-Cập nhật lần cuối: 01/01/2027 (thêm 2 mẫu Thứ 7 02/01 `#41 khong-ban-lam` & `#42 thunder-god-raijin`; catalog 42 mẫu / 11 nhóm).
+Cập nhật lần cuối: 02/01/2027 (thêm 2 mẫu Chủ Nhật 03/01 `#43 chu-nhat-khong-tinh-calo` & `#44 midnight-touge-90s`; catalog 44 mẫu / 11 nhóm).
 
-## Trạng thái catalog/website (kiểm 01/01/2027)
+## Trạng thái catalog/website (kiểm 02/01/2027)
 
-- Repo `master`: **42 mẫu**, 11 nhóm (mới nhất: `#41 khong-ban-lam`, `#42 thunder-god-raijin`).
-- Live `https://aoin.hsk30.xyz/api/catalog` kiểm 01/01/2027 sau đợt này: **count 42**, đủ 11 nhóm, cả 42 mẫu `available: true`, giá áo 169.000đ.
+- Repo `master`: **44 mẫu**, 11 nhóm (mới nhất: `#43 chu-nhat-khong-tinh-calo`, `#44 midnight-touge-90s`).
+- Live `https://aoin.hsk30.xyz/api/catalog` kiểm 02/01/2027 sau đợt này: **count 44**, đủ 11 nhóm, cả 44 mẫu `available: true`, giá áo 169.000đ.
 - Frontend frontend trang shop lấy chip nhóm động từ mẫu `available` trong `/api/catalog` (không hardcode nhóm), nên sau deploy 4 nhóm mới tự hiện và lọc được; test catalog có assert lọc đúng 1 mẫu cho từng nhóm mới.
 - Nhóm chuẩn chưa có mẫu: **Dark Aesthetic / Tối giản Á Đông**. Nhóm vừa dùng Ngày 12–13 (Ẩm thực, Cyber, Giấc Mơ, 3D Pop) tránh lặp ngay đợt kế tiếp nếu còn lựa chọn.
 - Format video gallery đã dùng (không dùng lại): outfit-change hard-cut, Underground Garage Hip-Hop Dance (Ngày 12); Christmas Car Toe-Tap Fashion, Cafe Selfie with Iced Latte (Ngày 13). Video người thật ~12 giây 720×1280–1080×1920 là mặc định; bản tạm mockup chỉ là dự phòng.
@@ -157,3 +157,8 @@ Mỗi đợt mẫu mới thêm: ngày, tiêu đề nguyên văn kèm dấu, nhó
 - KHÔNG BẬN LẮM (chỉ là lười rep) — Gu Nữ / Street Doodle Posca sáng màu 1688: cụm doodle rải thoáng gồm máy cassette boombox, tia sét cười, bàn tay peace, ván trượt, hoa cúc và chữ Graffiti nét bút dạ sạch `KHÔNG BẬN LẮM (chỉ là lười rep)`, nhóm `Cyber / 3D Chrome`, slug `khong-ban-lam`, đẹp nhất trên áo trắng/kem & ốp dẻo trong (bản áo đen đảo riêng chữ phụ `(chỉ là lười rep)` sang `#F4EEE4`), print 2880×2730px RGBA.
 - THUNDER GOD · RAIJIN 雷神 — Gu Nam / Tranh khắc gỗ Ukiyo-e Nhật Bản: Thần Sấm Raijin giữa vòng trống taiko, mây bão chàm, sóng lớn và tia sét đỏ-vàng kèm thẻ chữ dọc `雷神`, chữ khối Gothic `THUNDER GOD / RAIJIN · 雷神 // STORMBORN`, nhóm `Dark Aesthetic / Tối giản Á Đông`, slug `thunder-god-raijin`, đẹp đều trên áo đen (in lưng A3 cực nét, đảo chữ & nét tối sang `#F4EEE4`), áo trắng & ốp dẻo trong, print 2059×2880px RGBA.
 - Catalog sau đợt: 42 mẫu / 11 nhóm; mockup phôi áo chụp thật 500px/y=715.
+
+## Chủ Nhật — 03/01/2027 (sản xuất 02/01 — Công thức 2 tệp khách đối lập — quy trình Mục 0)
+- CHỦ NHẬT KHÔNG TÍNH CALO — Gu Nữ / Retro Diner Cute Graphic: mèo béo má hồng cầm ly trà sữa full topping và bánh sừng bò, nét viền vector dày sắc nét, chữ cong vintage `SUNDAY · CALORIE FREE` kèm dòng phụ `CHỦ NHẬT KHÔNG TÍNH CALO`, nhóm `Mèo & minh họa`, slug `chu-nhat-khong-tinh-calo`, đẹp nhất trên áo trắng/kem & ốp dẻo trong (bản áo đen đảo chữ phụ & nét viền tối sang `#F4EEE4`, giữ nguyên đỏ dâu, xanh matcha và vàng bơ), print 2676×2912px RGBA (DPI A4 ~256, A3 ~180).
+- MIDNIGHT TOUGE · 深夜走行 — Gu Nam / JDM Vintage Racing Streetwear: poster xe thể thao đèn gập phóng qua đèo đêm, cờ caro racing, vòng tốc độ và chữ khối `MIDNIGHT TOUGE // 90s NIGHT RUNNER` kèm Kanji dọc `深夜走行`, nhóm `Dark Aesthetic / Tối giản Á Đông`, slug `midnight-touge-90s`, đẹp đều trên áo đen (in lưng A3 cực nổi, đảo chữ & nét tối sang `#F4EEE4`), áo trắng & ốp dẻo trong, print 2510×2912px RGBA (DPI A4 ~256, A3 ~180).
+- Catalog sau đợt: 44 mẫu / 11 nhóm; mockup phôi áo chụp thật 500px/y=715.
